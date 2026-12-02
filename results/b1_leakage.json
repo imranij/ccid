@@ -1,0 +1,20 @@
+{
+  "n_records": 25148,
+  "n_train": 20118,
+  "n_val": 2514,
+  "n_test": 2516,
+  "test_rows_formula_in_train": 1996,
+  "share_test_rows_formula_in_train": 0.7933227344992051,
+  "val_rows_formula_in_train": 2021,
+  "share_val_rows_formula_in_train": 0.8038981702466189,
+  "distinct_test_keys": 2340,
+  "distinct_test_keys_in_train": 1916,
+  "train_seed_for_mse": 0,
+  "test_composition_mse_all": 0.045339934208055745,
+  "test_composition_mse_formula_in_train": 0.04529555658539216,
+  "test_composition_mse_formula_not_in_train": 0.046290736072338544,
+  "test_property_mse_formula_in_train": 4.873031674266489e-05,
+  "test_property_mse_formula_not_in_train": 0.0001065935035932433,
+  "mse_definition": "sum over composition dimensions of squared error, mean over rows; z sampled by reparameterisation with torch seed 12345 (a8_train.evaluate)",
+  "key": "b0_common.formula_key"
+}

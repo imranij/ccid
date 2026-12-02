@@ -1,0 +1,4 @@
+check,n,max_abs_diff,n_mismatch
+"spread recomputed vs a9_energetics_all spread_eV_per_atom (CHGNet, full)",253,4.9798583984461686e-05,0.0
+known flag b0 (T_full via formula_key) vs a9 in_training_table,253,,0.0
+cross-potential MAD and sign agreement vs a9_energetics_cross_potential.csv,5,1.1102230246251565e-16,

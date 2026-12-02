@@ -1,5 +1,5 @@
 """
-a3_analysis.py -- Novelty re-assessment for MTCOMM-D-26-04679, Stage-2 CVAE candidates.
+a3_analysis.py -- Novelty re-assessment, Stage-2 CVAE candidates.
 
 Runs:
   1. Load + filter + dedupe candidate CSV (valid==True, unique canonical_formula).

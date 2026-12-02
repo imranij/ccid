@@ -1,6 +1,6 @@
 # a8 — Fixing the free-bits bug and retraining the Composition-CVAE
 
-**MTCOMM-D-26-04679.** Working directory `analysis/a8_retrain`; outputs prefixed `a8_`.
+Working directory `analysis/a8_retrain`; outputs prefixed `a8_`.
 
 ---
 
@@ -90,7 +90,7 @@ kl_term = x.shape[0] * torch.clamp(kl_per_dim, min=free_bits_per_dim).sum()
 loss = comp_loss + property_weight*prop_loss + beta*kl_term
 ```
 
-Two points the authors should note in the rebuttal:
+Two points to note:
 
 1. The floor is applied **per dimension before summing** (Kingma et al., NeurIPS 2016). The
    deposited code clamped the *sum*, which makes the term a constant with zero gradient
@@ -153,7 +153,7 @@ Selected rows at β_max = 0.01 (the full grid is in the CSV):
   reconstruction/KL trade-off in the usual direction over most of the range, because the
   deposited model was so far inside the collapsed regime that any latent information helps.
 * **Active units saturate at 32/32 for every λ ≥ 0.05.** Free bits, applied correctly, are an
-  extremely effective guard. That alone answers the reviewers' posterior-collapse objection.
+  extremely effective guard. That alone resolves the posterior-collapse problem.
 * The real trade-off is **validity versus diversity**, and it is sharp. Validity peaks near
   λ ≈ 0.5 (0.44–0.51) and falls off a cliff beyond λ ≈ 1.5 (0.06 at λ = 2, 0.005 at λ = 8),
   while unique valid formulas peak on a broad plateau at λ ≈ 0.75–1.5 (~1,850–1,920) and then
@@ -309,8 +309,8 @@ unique valid formulas against random's 11,821.
    correction the latent is fully active, reconstruction improves 6.5×, and distinct valid
    candidates increase 25-fold — and the model still does not outperform random selection
    through the same rule-based filter" is a strong, self-consistent, publishable story. Either
-   half alone is weaker: the fix alone overclaims, the negative result alone invites the
-   reviewer to ask whether a correctly trained model would have done better. **It would not,
+   half alone is weaker: the fix alone overclaims, the negative result alone leaves open
+   whether a correctly trained model would have done better. **It would not,
    and now you can say so with evidence.**
 2. **Do not quote the sweep's best cell as "the model's performance".** The trade-off is real
    and steep. Table `tab:a8_freebits_sweep` should go in the paper or the SI in full.
@@ -318,7 +318,7 @@ unique valid formulas against random's 11,821.
    essentially nothing (§4.2). The free-bits fix repaired the *latent*, not the *conditional*
    part of the CVAE. If the paper wants to claim conditional inverse design, that needs
    separate work — the element-level MI is well above its null, but the paired-shuffle control
-   is the one a reviewer will run, and it is not passed.
+   is the stricter test, and it is not passed.
 4. **Audit finding C is untouched by this work.** The "target-proximity score" in
    `generate_composition_candidates.py` line 149 is still the mean of two random condition
    draws and still contains no information about the decoded candidate. Retraining does not fix
@@ -326,8 +326,8 @@ unique valid formulas against random's 11,821.
 5. **The deposited checkpoint should be replaced in the repository**, and the archived
    `composition_cvae_generated_candidates.csv` regenerated, if any retrained result is cited.
    Mixing numbers from the two would be worse than either.
-6. **Everything here is CPU-reproducible in under three hours.** There is no reason for the
-   revision to report a number the referees cannot re-derive.
+6. **Everything here is CPU-reproducible in under three hours.** Every number reported can be
+   re-derived.
 
 ---
 

@@ -1,0 +1,9 @@
+arm,top_cations,pooled_distinct_valid,pooled_distinct_train,pooled_distinct_dev,pooled_distinct_test,n_train_formulas
+D,4,9163,236,266,61,2666
+D,3,6290,59,70,12,2666
+Dshort,4,684,35,41,16,2666
+Dshort,3,475,23,30,11,2666
+Dmasked,4,21715,314,353,78,2666
+Dmasked,3,11555,114,132,30,2666
+Dshortmasked,4,724,37,44,16,2666
+Dshortmasked,3,485,23,30,11,2666

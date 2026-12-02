@@ -1,0 +1,6 @@
+method,n_per_arm,base_rate,direction,detectable_rate,min_detectable_difference,alpha,power
+"arcsine (Cohen h), normal approx.",50,0.25,increase,0.5183550088973371,0.2683550088973371,0.05,0.8
+"arcsine (Cohen h), normal approx.",50,0.25,decrease,0.058101661483587495,0.1918983385164125,0.05,0.8
+"Fisher exact, two-sided, enumerated",50,0.25,increase,0.54,0.29000000000000004,0.05,0.8
+"Fisher exact, two-sided, enumerated",50,0.25,decrease,0.04,0.21,0.05,0.8
+"arcsine, n per arm for 0.25 vs 0.35",328,0.25,increase,0.35,0.1,0.05,0.8

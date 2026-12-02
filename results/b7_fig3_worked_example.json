@@ -1,0 +1,166 @@
+{
+ "valid_example": {
+  "file": "results/b1_decoded_D_run0.npy",
+  "row": 32,
+  "run": 0,
+  "vocab": "results/b1_vocab_D.json",
+  "o_frac": 0.6676328625757578,
+  "ranked": [
+   [
+    "La",
+    0.0661562711005772
+   ],
+   [
+    "Ta",
+    0.06491820317496468
+   ],
+   [
+    "Sc",
+    0.04873054812020097
+   ],
+   [
+    "Li",
+    0.03205133310596873
+   ],
+   [
+    "Ge",
+    0.03145582257462037
+   ],
+   [
+    "Na",
+    0.028015018869979643
+   ]
+  ],
+  "n_cation_entries_above_0p01": 7,
+  "kept": [
+   "La",
+   "Ta",
+   "Sc",
+   "Li"
+  ],
+  "renorm": [
+   [
+    "La",
+    0.31226946646895726
+   ],
+   [
+    "Ta",
+    0.30642556377988955
+   ],
+   [
+    "Sc",
+    0.23001692823799796
+   ],
+   [
+    "Li",
+    0.1512880415131553
+   ]
+  ],
+  "raw": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "gcd": 1,
+  "reduced": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "balanced_o": [
+   6
+  ],
+  "o_count": 6,
+  "o_out_frac": 0.6,
+  "filter_formula": "LaTaScLiO6",
+  "key": "LaLiO6ScTa",
+  "status": "charge-balanced oxide candidate",
+  "valid_proposals_same_key_run0": 9,
+  "first_index": 32,
+  "known": true,
+  "in_development": false,
+  "in_test": true,
+  "wide_gap": true,
+  "low_hull": false,
+  "chem_pass": true,
+  "assignment_note": "balanced without Ti(3+)/Sn(2+)",
+  "open_shell": ""
+ },
+ "rejected_example": {
+  "row": 10,
+  "o_frac": 0.6233115807515253,
+  "ranked": [
+   [
+    "Ca",
+    0.11429848442433362
+   ],
+   [
+    "Ti",
+    0.10585874613674118
+   ],
+   [
+    "Ge",
+    0.06026939331606212
+   ],
+   [
+    "Sn",
+    0.038676952606151234
+   ],
+   [
+    "Sr",
+    0.029627868621273052
+   ],
+   [
+    "Hf",
+    0.01042034319989295
+   ]
+  ],
+  "kept": [
+   "Ca",
+   "Ti",
+   "Ge",
+   "Sn"
+  ],
+  "raw": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "gcd": 1,
+  "reduced": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "charge_options": {
+   "Ca": [
+    2
+   ],
+   "Ti": [
+    3,
+    4
+   ],
+   "Ge": [
+    4
+   ],
+   "Sn": [
+    2,
+    4
+   ]
+  },
+  "balanced_o": [
+   6,
+   7
+  ],
+  "o_count": 7,
+  "o_out_frac": 0.6363636363636364,
+  "status": "risk elements present",
+  "returned_formula": "CaTiGeSnO7",
+  "unusual_elements": "Ge"
+ },
+ "low_hull_test_formulas_among_valid_outputs_run0": 0
+}

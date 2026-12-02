@@ -1,0 +1,132 @@
+{
+  "whitelist_cations": 40,
+  "closed_shell_cations": [
+    "Al",
+    "Ba",
+    "Bi",
+    "Ca",
+    "Ce",
+    "Ga",
+    "Hf",
+    "In",
+    "K",
+    "La",
+    "Li",
+    "Lu",
+    "Mg",
+    "Mo",
+    "Na",
+    "Nb",
+    "Sc",
+    "Si",
+    "Sn",
+    "Sr",
+    "Ta",
+    "Ti",
+    "W",
+    "Y",
+    "Zn",
+    "Zr"
+  ],
+  "n_closed_shell": 26,
+  "open_shell_at_highest_state": [
+    "Co",
+    "Cu",
+    "Dy",
+    "Er",
+    "Fe",
+    "Gd",
+    "Ho",
+    "Nd",
+    "Ni",
+    "Pr",
+    "Sm",
+    "Tb",
+    "Tm",
+    "Yb"
+  ],
+  "n_open_shell": 14,
+  "share_open_shell": 0.35,
+  "arm_A_top4": {
+    "per_run": [
+      {
+        "run": 0,
+        "distinct_valid": 8074,
+        "open_shell_share": 0.7946494921971761,
+        "chem_pass_share": 0.191726529601189
+      },
+      {
+        "run": 1,
+        "distinct_valid": 7997,
+        "open_shell_share": 0.7982993622608479,
+        "chem_pass_share": 0.18869576091034138
+      },
+      {
+        "run": 2,
+        "distinct_valid": 8042,
+        "open_shell_share": 0.7949515046008455,
+        "chem_pass_share": 0.19000248694354638
+      },
+      {
+        "run": 3,
+        "distinct_valid": 8083,
+        "open_shell_share": 0.7973524681430162,
+        "chem_pass_share": 0.18557466287269578
+      },
+      {
+        "run": 4,
+        "distinct_valid": 8065,
+        "open_shell_share": 0.7924364538127713,
+        "chem_pass_share": 0.19094854308741477
+      }
+    ],
+    "open_shell_share_mean": 0.7955378562029314,
+    "open_shell_share_sd": 0.0023275753368413674,
+    "chem_pass_share_mean": 0.18938959668303745,
+    "chem_pass_share_sd": 0.0024136244469598386,
+    "pooled_distinct_valid": 31663,
+    "pooled_open_shell_share": 0.8224741812209835,
+    "pooled_chem_pass_share": 0.1626188295486846
+  },
+  "arm_A_top3": {
+    "per_run": [
+      {
+        "run": 0,
+        "distinct_valid": 7227,
+        "open_shell_share": 0.7626954476269545,
+        "chem_pass_share": 0.22139200221392002
+      },
+      {
+        "run": 1,
+        "distinct_valid": 7346,
+        "open_shell_share": 0.767900898448135,
+        "chem_pass_share": 0.2161720664307106
+      },
+      {
+        "run": 2,
+        "distinct_valid": 7318,
+        "open_shell_share": 0.7634599617381799,
+        "chem_pass_share": 0.21959551790106588
+      },
+      {
+        "run": 3,
+        "distinct_valid": 7289,
+        "open_shell_share": 0.7673206201124982,
+        "chem_pass_share": 0.21950884895047332
+      },
+      {
+        "run": 4,
+        "distinct_valid": 7340,
+        "open_shell_share": 0.7615803814713896,
+        "chem_pass_share": 0.22343324250681199
+      }
+    ],
+    "open_shell_share_mean": 0.7645914618794314,
+    "open_shell_share_sd": 0.0028435208326267856,
+    "chem_pass_share_mean": 0.22002033560059636,
+    "chem_pass_share_sd": 0.002682380804601707,
+    "pooled_distinct_valid": 25770,
+    "pooled_open_shell_share": 0.7858750485060148,
+    "pooled_chem_pass_share": 0.19802095459837019
+  }
+}

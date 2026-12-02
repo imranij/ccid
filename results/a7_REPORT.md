@@ -1,6 +1,6 @@
 # a7 — Does the CVAE produce *better* candidates than random, conditional on passing the same filter?
 
-**MTCOMM-D-26-04679 · Agent 7 (quality comparison) · all numbers computed in this session**
+**Agent 7 (quality comparison) · all numbers computed in this session**
 
 ---
 

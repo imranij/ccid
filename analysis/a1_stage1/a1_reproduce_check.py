@@ -1,4 +1,4 @@
-"""Reproduction audit for the Stage-1 artifacts of MTCOMM-D-26-04679.
+"""Reproduction audit for the Stage-1 artifacts.
 
 Compares (i) the archived processed_results CSVs against a fresh, unmodified
 re-run of inverse_design_baseline.py + candidate_validation_pack.py, and

@@ -1,0 +1,46 @@
+{
+ "T_full_records": 25148,
+ "T_full_distinct_formulas": 12150,
+ "T_full_pure_oxide_records": 8680,
+ "T_full_gap_zero_records": 22086,
+ "T_ox_formulas": 3809,
+ "T_ox_split": {
+  "train": 2666,
+  "test": 763,
+  "val": 380
+ },
+ "T_ox_split_family": {
+  "train": 2713,
+  "test": 731,
+  "val": 365
+ },
+ "T_ox_gap_positive": 1875,
+ "T_ox_u_g_ge_0p5": 896,
+ "T_ox_in_multiple_sources": 1306,
+ "T_ox_n_cations": {
+  "1": 68,
+  "2": 2525,
+  "3": 197,
+  "4": 1019
+ },
+ "T_ox_families": 199,
+ "test_formulas": 763,
+ "test_wide_gap": 179,
+ "test_low_hull": 90,
+ "test_by_n_cations": {
+  "1": 9,
+  "2": 506,
+  "3": 33,
+  "4": 215
+ },
+ "test_wide_gap_by_n_cations": {
+  "2": 68,
+  "3": 11,
+  "4": 100
+ },
+ "test_low_hull_by_n_cations": {
+  "2": 90
+ },
+ "low_hull_total": 452,
+ "low_hull_threshold_eV_per_atom": 0.05
+}

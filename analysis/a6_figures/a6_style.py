@@ -1,5 +1,5 @@
 """
-a6_style.py -- shared figure style for MTCOMM-D-26-04679 (revision).
+a6_style.py -- shared figure style.
 
 One style module imported by every a6 figure script so the set reads as a system.
 

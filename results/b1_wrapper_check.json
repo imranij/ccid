@@ -1,0 +1,43 @@
+{
+  "loss_identical_epochs_1_150_three_configs": true,
+  "loss_mismatches": [],
+  "warmup_epochs": {
+    "150": 50,
+    "1130": 377
+  },
+  "beta_over_beta_max": {
+    "150": {
+      "1": 0.02,
+      "25": 0.5,
+      "49": 0.979999,
+      "50": 0.999999,
+      "51": 0.999999,
+      "150": 0.999999
+    },
+    "1130": {
+      "1": 0.002652,
+      "50": 0.132626,
+      "188": 0.498673,
+      "376": 0.997347,
+      "377": 0.999999,
+      "378": 0.999999,
+      "1130": 0.999999
+    }
+  },
+  "training_check_seed0_lambda1_beta0.01_150_epochs": {
+    "stored": {
+      "selected_epoch": 131,
+      "best_val_loss_at_beta_max": 0.3808766515631425
+    },
+    "wrapper": {
+      "selected_epoch": 131,
+      "best_val_loss_at_beta_max": 0.3808766515631425,
+      "parameters_identical_to_stored_checkpoint": true
+    },
+    "a8_direct": {
+      "selected_epoch": 131,
+      "best_val_loss_at_beta_max": 0.3808766515631425,
+      "parameters_identical_to_stored_checkpoint": true
+    }
+  }
+}

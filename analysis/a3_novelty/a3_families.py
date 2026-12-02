@@ -8,7 +8,7 @@ formulas land in the same family iff one can be obtained from the other by
 swapping cations that occupy chemically equivalent (same-group) roles,
 e.g. Al2ZrHfO7 and Al2ZrScO6-type patterns with matching shapes.
 
-This directly tests Reviewer 1's observation that the top-10 list is
+This tests whether the top-10 list is
 mostly permutations of ~8 common cations across a handful of templates.
 """
 from __future__ import annotations

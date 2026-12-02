@@ -1,5 +1,5 @@
 """
-a4_tables.py -- booktabs LaTeX tables for the revision.
+a4_tables.py -- booktabs LaTeX tables.
 
 Every number written here is read from a file produced by a script in this directory.
 Nothing is typed in by hand except the PUBLISHED column, which is read verbatim from
@@ -184,7 +184,7 @@ def table_full_screen(path: str):
     scr = pd.read_csv(os.path.join(RESULTS, "a4_descriptor_screen_all_candidates.csv"))
     lines = [HEAD, r"\begin{longtable}{lccccl}",
              r"\caption{Descriptor screen extended to all unique valid Composition-CVAE "
-             r"candidates, as requested by the reviewers. $t$ is reported only where a "
+             r"candidates. $t$ is reported only where a "
              r"perovskite-derived site assignment exists. The final column records whether "
              r"the composition can be charge-balanced using only the standard closed-shell "
              r"oxidation state of every cation, or whether it requires a reduced, open-shell "

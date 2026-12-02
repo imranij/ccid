@@ -1,0 +1,62 @@
+{
+  "n_development_formulas": 3046,
+  "excluded": {
+    "no oxidation-state guess": 651,
+    "species not in Hautier lambda table": 77,
+    "non-oxide anion or fractional state": 1
+  },
+  "n_qualifying": 2317,
+  "qualifying_by_n_cations": {
+    "1": 39,
+    "2": 1310,
+    "3": 164,
+    "4": 804
+  },
+  "development_by_n_cations": {
+    "1": 59,
+    "2": 2019,
+    "3": 164,
+    "4": 804
+  },
+  "n_replacement_species": 94,
+  "thresholds": {
+    "1e-3": {
+      "threshold": 0.001,
+      "n_sampleable_parents": 1729,
+      "sampleable_by_n_cations": {
+        "1": 38,
+        "2": 1287,
+        "3": 137,
+        "4": 267
+      },
+      "admissible_tuples_median": 19.0,
+      "admissible_tuples_max": 84,
+      "admissible_tuples_total": 37977
+    },
+    "1e-2": {
+      "threshold": 0.01,
+      "n_sampleable_parents": 606,
+      "sampleable_by_n_cations": {
+        "1": 34,
+        "2": 560,
+        "3": 12
+      },
+      "admissible_tuples_median": 2.0,
+      "admissible_tuples_max": 17,
+      "admissible_tuples_total": 2385
+    },
+    "1e-4": {
+      "threshold": 0.0001,
+      "n_sampleable_parents": 2292,
+      "sampleable_by_n_cations": {
+        "1": 39,
+        "2": 1310,
+        "3": 159,
+        "4": 784
+      },
+      "admissible_tuples_median": 73.0,
+      "admissible_tuples_max": 462,
+      "admissible_tuples_total": 277939
+    }
+  }
+}

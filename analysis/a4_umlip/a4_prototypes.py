@@ -1,7 +1,7 @@
 """
 a4_prototypes.py -- structure hypothesis generation for composition-only candidates.
 
-The CVAE candidates of MTCOMM-D-26-04679 are compositions with no structure. To get
+The CVAE candidates are compositions with no structure. To get
 any physics-based energy we must first invent plausible structures. Two independent
 families of hypothesis are built here:
 

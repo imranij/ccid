@@ -1,4 +1,4 @@
-"""Shared harness for a8 (loss fix + retrain) — MTCOMM-D-26-04679.
+"""Shared harness for a8 (loss fix + retrain).
 
 Reuses the a2 evaluation harness verbatim so that every number computed for a
 retrained checkpoint passes through the byte-identical decode / charge-balance /

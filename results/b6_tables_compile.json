@@ -1,0 +1,20 @@
+{
+  "ms/tab_counts.tex [normalsize]": "ok",
+  "ms/tab_counts.tex [small]": "ok",
+  "ms/tab_pairwise.tex [normalsize]": "ok",
+  "ms/tab_pairwise.tex [small]": "ok",
+  "ms/tab_rediscovery.tex [normalsize]": "ok (overfull hbox: Overfull \\hbox (35.65579pt too wide) in paragraph at lines 1--10)",
+  "ms/tab_rediscovery.tex [small]": "ok",
+  "ms/tab_conditioning.tex [normalsize]": "ok",
+  "ms/tab_conditioning.tex [small]": "ok",
+  "si/tab_counts_top3.tex [normalsize]": "ok",
+  "si/tab_counts_top3.tex [small]": "ok",
+  "si/tab_variants.tex [normalsize]": "ok (overfull hbox: Overfull \\hbox (19.73074pt too wide) in paragraph at lines 1--10)",
+  "si/tab_variants.tex [small]": "ok",
+  "si/tab_overlap.tex [normalsize]": "ok",
+  "si/tab_overlap.tex [small]": "ok",
+  "si/tab_csub_threshold.tex [normalsize]": "ok",
+  "si/tab_csub_threshold.tex [small]": "ok",
+  "si/tab_filter_sensitivity.tex [normalsize]": "ok (overfull hbox: Overfull \\hbox (29.32384pt too wide) in paragraph at lines 1--10)",
+  "si/tab_filter_sensitivity.tex [small]": "ok"
+}

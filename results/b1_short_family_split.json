@@ -1,0 +1,29 @@
+{
+  "lambda": 1.0,
+  "beta_max": 0.01,
+  "train_seed": 0,
+  "family_split": {
+    "n_train": 2713,
+    "n_val": 365,
+    "n_test": 731,
+    "vocab_size": 73,
+    "selected_epoch": 140,
+    "best_val_loss": 0.38575948427801265,
+    "test_composition_mse": 0.06323059215102085,
+    "test_property_mse": 0.0003008460969996681,
+    "total_kl_nats_test": 27.095178604125977,
+    "active_units_0p01_test": 32,
+    "wall_clock_seconds": 16.984737157821655
+  },
+  "formula_split": {
+    "n_train": 2666,
+    "n_val": 380,
+    "n_test": 763,
+    "vocab_size": 73,
+    "test_composition_mse": 0.0584737526479898,
+    "test_property_mse": 0.0002104711973963,
+    "source": "results/b1_ox_models.csv, train_seed 0"
+  },
+  "ratio_family_over_formula_composition_mse": 1.0813499952990375,
+  "mse_definition": "sum over composition dimensions of squared error, mean over rows; z sampled by reparameterisation with torch seed 12345"
+}

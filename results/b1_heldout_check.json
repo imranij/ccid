@@ -1,0 +1,16 @@
+{
+  "n_rows": {
+    "train": 2666,
+    "val": 380,
+    "test": 763
+  },
+  "n_distinct_keys": {
+    "train": 2666,
+    "val": 380,
+    "test": 763
+  },
+  "test_keys_in_train": 0,
+  "test_keys_in_val": 0,
+  "val_keys_in_train": 0,
+  "use_of_test_split": "idx['test'] is passed only to evaluate() and latent_kl() after training in b1_ox_final.py, b1_family_split.py and b1_summary.py; train() receives idx['train'] (gradient steps) and idx['val'] (checkpoint selection); b1_ox_grid.py reads only train and val; the vocabulary is built from the train rows only."
+}

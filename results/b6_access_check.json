@@ -1,0 +1,57 @@
+{
+  "B": {
+    "max_abs_diff_vs_development_weights": 9.71445146547012e-17,
+    "max_abs_diff_vs_weights_with_test": 0.001597358767878438,
+    "uses_development_only": true
+  },
+  "Bgap": {
+    "max_abs_diff_vs_development_weights": 9.71445146547012e-17,
+    "max_abs_diff_vs_weights_with_test": 0.003562928604278752,
+    "uses_development_only": true
+  },
+  "C_top4": {
+    "n_parents": 1729,
+    "parents_in_test": 0,
+    "parents_not_in_development": 0
+  },
+  "C_top3": {
+    "n_parents": 1729,
+    "parents_in_test": 0,
+    "parents_not_in_development": 0
+  },
+  "C_thr1e-2_top4": {
+    "n_parents": 606,
+    "parents_in_test": 0,
+    "parents_not_in_development": 0
+  },
+  "C_thr1e-4_top4": {
+    "n_parents": 2292,
+    "parents_in_test": 0,
+    "parents_not_in_development": 0
+  },
+  "D_vocab": {
+    "matches_train_split_rule": true,
+    "n": 73
+  },
+  "Dshort_vocab": {
+    "matches_train_split_rule": true,
+    "n": 73
+  },
+  "Dfull_training_rows": {
+    "test_all": {
+      "n_targets": 763,
+      "targets_in_training_rows": 709,
+      "reachable_top4_in_training_rows": 136
+    },
+    "test_wide_gap": {
+      "n_targets": 179,
+      "targets_in_training_rows": 162,
+      "reachable_top4_in_training_rows": 76
+    },
+    "test_low_hull": {
+      "n_targets": 90,
+      "targets_in_training_rows": 87,
+      "reachable_top4_in_training_rows": 26
+    }
+  }
+}

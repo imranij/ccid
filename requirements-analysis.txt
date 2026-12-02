@@ -1,15 +1,27 @@
-# Versions used for the analyses in analysis/ (tested on Python 3.11, CPU)
-torch==2.14.0
-numpy==2.4.4
-pandas==2.3.3
-scikit-learn==1.8.0
-scipy==1.17.1
-matplotlib==3.10.9
+# Exact versions of the environment that ran every b-series analysis (analysis/b0_* to b9_*)
+# and the test suite: Python 3.13.18, CPU only (2 cores), Linux.
+# Install with:  pip install -r requirements-analysis.txt
+torch==2.15.0
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
 seaborn==0.13.2
-pymatgen==2026.5.4
-matminer==0.10.1
-ase==3.29.0
-chgnet==0.4.2
-mace-torch==0.3.16
-pyxtal==1.1.5
-ElMD==0.5.15
+pymatgen==2026.10.24
+pymatgen-core==2026.10.31
+monty==2026.10.21
+spglib==2.8.0
+pytest==9.1.1
+
+# The archived analyses analysis/a4_umlip, a7_quality and a9_fourarm (structure hypotheses,
+# CHGNet and MACE-MP-0 relaxations, surrogate models, Element Mover's Distance) also need the
+# packages below. They ran in a separate Python 3.11 environment with torch 2.14.0,
+# numpy 2.4.4, pandas 2.3.3, scikit-learn 1.8.0, scipy 1.17.1, matplotlib 3.10.9 and
+# pymatgen 2026.5.4. They are not needed for any b-series script or test.
+# matminer==0.10.1
+# ase==3.29.0
+# chgnet==0.4.2
+# mace-torch==0.3.16
+# pyxtal==1.1.5
+# ElMD==0.5.15

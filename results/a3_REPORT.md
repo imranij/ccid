@@ -1,4 +1,4 @@
-# A3 — Novelty re-assessment of Stage-2 CVAE candidates (MTCOMM-D-26-04679)
+# A3 — Novelty re-assessment of Stage-2 CVAE candidates
 
 Agent: a3_novelty. All numbers below come from scripts in
 `analysis/a3_novelty/` (`a3_analysis.py`, `a3_families.py`,
@@ -65,7 +65,7 @@ entry existing in a structured database we could not query.
   stoichiometry, in the training table).
 
 **Bottom line for Task 1: the paper's novelty claim cannot be upgraded to
-"externally verified" with the tools available here, and the revision
+"externally verified" with the tools available here, and the paper
 should not claim external-database verification it does not have.**
 
 ---
@@ -142,7 +142,7 @@ Two formulas land in the same family exactly when one can be produced from
 the other by swapping cations that fill the same structural role and sit
 in the same periodic-table group (e.g. Zr↔Hf, both group 4; Sc↔Y, both
 group 3) at the same stoichiometric position — this operationalises
-Reviewer 1's "single same-group substitution" observation.
+the "single same-group substitution" concern.
 
 **Result: 66 unique formulas fall into 46 distinct substitution families.**
 Family-size distribution: 32 families are singletons (one formula each,
@@ -154,8 +154,7 @@ families:
   AlHfO5Sc, AlLaO5Zr, GaO5ScTi, AlO5ScTi, GaO5TiY` — 6 members, all an
   M(III)-M(IV)-M(III/13) + O5 template with Al/Ga (group 13) and
   Sc/Ti/Zr/La/Y (groups 3–4) permuted across the same two slots.
-  These are the formulas Reviewer 1's Al2-{Zr,Hf,Sc,La,Ba} observation was
-  pointing at.
+  These are the Al2-{Zr,Hf,Sc,La,Ba} formulas.
 - **F02** (shape 4-1-1-1 + O4, cation groups {2,3,13}): `AlBaO4Sc,
   BaGaLaO4, AlBaLaO4, BaGaO4Sc` — 4 members, Al/Ga in the group-13 slot,
   Sc/La in the group-3 slot, Ba fixed.
@@ -207,14 +206,13 @@ diversity. Full family membership is in `a3_families.csv` /
    field-level novelty claim — it is a training-set-relative number only;
    the manuscript text should say so explicitly rather than implying
    database verification.
-2. If a real OPTIMADE/Materials-Project cross-check is wanted before
-   resubmission, it needs to be run from a network environment that (a)
+2. If a real OPTIMADE/Materials-Project cross-check is wanted, it needs to be run from a network environment that (a)
    has an allow-listed path to at least one of these five hosts, and
    (b) — for Alexandria and AFLOW specifically — either finds a working
    filtered-query path (the servers 500 on any filter through the tool
    used here) or downloads/queries a local snapshot instead of the live
    API.
-3. Reviewer 1's substitution-family critique is correct and, if anything,
+3. The substitution-family concern is correct and, if anything,
    understated for the top of the ranking: the two top-scoring families
    (F01, F02) alone cover 10 of the 66 unique candidates and are built
    from swapping Al/Ga, Sc/Ti/Zr/La/Y and Ba/nothing on a fixed

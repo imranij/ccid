@@ -1,0 +1,8 @@
+arm,label,pooled_yield,single_cation_yield,single_cation_share,single_cation_formulas,per_run_single_cation_mean
+A,Random,5054,14,0.002770083102493075,BaO CaO CeO2 HfO2 MgO MoO3 O2Si O2Sn O2Ti O2Zr O3W OSr OYb OZn,14.0
+B,Frequency,6414,14,0.002182725288431556,BaO CaO CeO2 HfO2 MgO MoO3 O2Si O2Sn O2Ti O2Zr O3W OSr OYb OZn,14.0
+Bgap,Gap frequency,12174,12,0.0009857072449482504,BaO CaO CeO2 HfO2 MgO O2Si O2Sn O2Ti O2Zr OSr OYb OZn,11.2
+R,Closed-shell rule,12981,13,0.001001463677682767,BaO CaO CeO2 HfO2 MgO MoO3 O2Si O2Sn O2Ti O2Zr O3W OSr OZn,13.0
+C,Ion substitution,171,6,0.03508771929824561,CeO2 O2Sn O2Ti O2Zr O3W OYb,6.0
+D,CVAE-ox,4415,1,0.00022650056625141563,OSr,0.2
+Dmasked,CVAE-ox (masked),8481,12,0.0014149274849663955,BaO CaO CeO2 HfO2 MgO MoO3 O2Si O2Ti O2Zr O3W OSr OYb,5.8

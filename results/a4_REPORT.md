@@ -1,5 +1,5 @@
 # a4 — Physics-based validation of the Composition-CVAE candidates
-### MTCOMM-D-26-04679, revision support. Agent a4 (uMLIP / energetics / descriptor screen).
+### Agent a4 (uMLIP / energetics / descriptor screen).
 
 ---
 
@@ -253,7 +253,7 @@ unconventionally defined. The corrected values are also far less alarming — 0.
 rather than 0.28–0.43 — but they are still outside the perovskite range, which is the
 correct conclusion for these compositions.
 
-### 4.3 A problem the reviewers have not yet found: 24 candidates need reduced cations
+### 4.3 A further problem: 24 candidates need reduced cations
 
 The generator's `OXIDATION_STATES` table (`composition_cvae_common.py`) allows
 **Ti: [3, 4]** and **Sn: [2, 4]**. I tested every candidate against the standard
@@ -295,8 +295,7 @@ A₂BB′O₆). That is **13 of the 66 candidates**. For the other **53** the co
 The defensible options are (a) drop it entirely, or (b) report it only for the 13
 perovskite-derived candidates, with corrected values, explicitly as a geometric
 plausibility indicator and not as thermodynamics. Reporting *t* ≈ 0.3 alongside the phrase
-"thermodynamically favorable" is exactly the combination the reviewers objected to, and
-they are right.
+"thermodynamically favorable" is a combination that the data do not support.
 
 ---
 
@@ -311,7 +310,7 @@ Does what the sandbox could not:
   (`--n-random 200`), which is what actually tightens the upper bound;
 - with `MP_API_KEY` set, pulls competing phases per chemical system, **re-relaxes them
   with the same potential**, and builds a genuine internally-consistent convex hull
-  (`--hull`), giving the E_above_hull the reviewers asked for;
+  (`--hull`), giving a genuine E_above_hull;
 - checkpoints after every relaxation and resumes.
 
 ```bash
@@ -358,7 +357,7 @@ converged**; competing phases must be run at identical settings.
 | `a4_descriptor_forensics.json` | the 12-definition *t* panel, Δχ check, score reconstruction |
 | `a4_structures/` | **541 relaxed CIFs** |
 | `a4_table_descriptor_correction.tex` | booktabs — replaces Table 12 |
-| `a4_table_full_descriptor_screen.tex` | booktabs longtable — all 66, as reviewers asked |
+| `a4_table_full_descriptor_screen.tex` | booktabs longtable — all 66 candidates |
 | `a4_table_umlip_energetics.tex` | booktabs — new uMLIP table |
 | `a4_dgx_umlip_screen.py`, `a4_dft_inputs.py` | hand-off scripts |
 
@@ -382,8 +381,7 @@ converged**; competing phases must be run at identical settings.
    66 candidates; and one of the six candidates is not in the deposited pool at all.
 4. **Raise the Ti³⁺/Sn²⁺ issue yourselves** (§4.3). 36 % of the "valid" candidates are
    charge-balanced only via reduced, open-shell cations that contradict a wide-gap
-   dielectric target. A reviewer who notices this after you have defended the validity
-   rate will be much harder to answer than one who reads your own disclosure.
+   dielectric target. It should be disclosed alongside the validity rate.
 5. **13 candidates have no energetics at all** (Nb/Ta, §0.B). Do not let them silently
    disappear from a results table — state the gap.
 6. Every number in this report comes from a script in `analysis/a4_umlip/` run on

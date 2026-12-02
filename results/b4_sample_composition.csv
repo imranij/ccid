@@ -1,0 +1,161 @@
+arm,quantity,value,source
+A,n_candidates,50,computed
+A,n_unique_valid_pool,11744,a7_population_summary.json (n_random_uniform41)
+A,n_eligible_14_cation,331,a7_energetics_random_eligible.csv (rows)
+A,share_pool_eligible_14_cation,0.028184604904632152,ratio of the two rows above
+A,k_known_T_full,5,b0_common.formula_key + known_keys()
+A,share_known_T_full,0.1,computed
+A,share_known_lo,0.04347576493189041,computed
+A,share_known_hi,0.21360231437479654,computed
+A,k_in_training_table_a9,5,a9_energetics_all.csv in_training_table
+A,k_n_cations_1,0,computed
+A,k_n_cations_2,0,computed
+A,k_n_cations_3,50,computed
+A,n_distinct_families,41,a9_common.family_id
+A,largest_family_size,3,a9_common.family_id
+A,n_singleton_families,33,a9_common.family_id
+A,stoichiometry_classes,3c_6O:18; 3c_5O:17; 3c_7O:10; 3c_4O:4; 3c_3O:1,cation count and O count of the reduced formula
+A,k_reduced_reference_Ti2O3,6,a9_energetics_all.csv decomposition_recipe
+A,k_reduced_reference_SnO,9,a9_energetics_all.csv decomposition_recipe
+A,elem_share_Al,0.16,computed
+A,elem_share_Ga,0.24,computed
+A,elem_share_Sc,0.18,computed
+A,elem_share_Y,0.16,computed
+A,elem_share_La,0.3,computed
+A,elem_share_Zr,0.14,computed
+A,elem_share_Hf,0.24,computed
+A,elem_share_Ti,0.24,computed
+A,elem_share_Sn,0.24,computed
+A,elem_share_Si,0.24,computed
+A,elem_share_Ba,0.12,computed
+A,elem_share_Sr,0.22,computed
+A,elem_share_Ca,0.24,computed
+A,elem_share_Mg,0.28,computed
+B,n_candidates,50,computed
+B,n_unique_valid_pool,8870,a7_population_summary.json (n_random_freq41)
+B,n_eligible_14_cation,680,a9_energetics_eligible_B.csv (rows)
+B,share_pool_eligible_14_cation,0.07666290868094701,ratio of the two rows above
+B,k_known_T_full,2,b0_common.formula_key + known_keys()
+B,share_known_T_full,0.04,computed
+B,share_known_lo,0.011038884327619805,computed
+B,share_known_hi,0.1346009068750702,computed
+B,k_in_training_table_a9,2,a9_energetics_all.csv in_training_table
+B,k_n_cations_1,0,computed
+B,k_n_cations_2,0,computed
+B,k_n_cations_3,50,computed
+B,n_distinct_families,38,a9_common.family_id
+B,largest_family_size,3,a9_common.family_id
+B,n_singleton_families,30,a9_common.family_id
+B,stoichiometry_classes,3c_5O:19; 3c_6O:14; 3c_7O:12; 3c_4O:4; 3c_8O:1,cation count and O count of the reduced formula
+B,k_reduced_reference_Ti2O3,9,a9_energetics_all.csv decomposition_recipe
+B,k_reduced_reference_SnO,9,a9_energetics_all.csv decomposition_recipe
+B,elem_share_Al,0.1,computed
+B,elem_share_Ga,0.12,computed
+B,elem_share_Sc,0.18,computed
+B,elem_share_Y,0.22,computed
+B,elem_share_La,0.14,computed
+B,elem_share_Zr,0.26,computed
+B,elem_share_Hf,0.24,computed
+B,elem_share_Ti,0.36,computed
+B,elem_share_Sn,0.22,computed
+B,elem_share_Si,0.32,computed
+B,elem_share_Ba,0.28,computed
+B,elem_share_Sr,0.28,computed
+B,elem_share_Ca,0.14,computed
+B,elem_share_Mg,0.14,computed
+C,n_candidates,50,computed
+C,n_unique_valid_pool,765,a9_umlip_sample_summary.json (C.n_unique_valid)
+C,n_eligible_14_cation,154,a9_umlip_sample_summary.json (C.n_eligible)
+C,share_pool_eligible_14_cation,0.20130718954248367,ratio of the two rows above
+C,k_known_T_full,23,b0_common.formula_key + known_keys()
+C,share_known_T_full,0.46,computed
+C,share_known_lo,0.3296965219222435,computed
+C,share_known_hi,0.5960112860084253,computed
+C,k_in_training_table_a9,23,a9_energetics_all.csv in_training_table
+C,k_n_cations_1,1,computed
+C,k_n_cations_2,14,computed
+C,k_n_cations_3,35,computed
+C,n_distinct_families,26,a9_common.family_id
+C,largest_family_size,4,a9_common.family_id
+C,n_singleton_families,12,a9_common.family_id
+C,stoichiometry_classes,3c_6O:23; 2c_3O:12; 3c_4O:5; 3c_5O:5; 3c_7O:2; 2c_7O:1; 2c_4O:1; 1c_2O:1,cation count and O count of the reduced formula
+C,k_reduced_reference_Ti2O3,2,a9_energetics_all.csv decomposition_recipe
+C,k_reduced_reference_SnO,3,a9_energetics_all.csv decomposition_recipe
+C,elem_share_Al,0.1,computed
+C,elem_share_Ga,0.22,computed
+C,elem_share_Sc,0.08,computed
+C,elem_share_Y,0.04,computed
+C,elem_share_La,0.14,computed
+C,elem_share_Zr,0.16,computed
+C,elem_share_Hf,0.1,computed
+C,elem_share_Ti,0.28,computed
+C,elem_share_Sn,0.3,computed
+C,elem_share_Si,0.32,computed
+C,elem_share_Ba,0.36,computed
+C,elem_share_Sr,0.3,computed
+C,elem_share_Ca,0.14,computed
+C,elem_share_Mg,0.14,computed
+D,n_candidates,50,computed
+D,n_unique_valid_pool,2135,a9_umlip_sample_summary.json (D.n_unique_valid)
+D,n_eligible_14_cation,839,a9_umlip_sample_summary.json (D.n_eligible)
+D,share_pool_eligible_14_cation,0.39297423887587823,ratio of the two rows above
+D,k_known_T_full,2,b0_common.formula_key + known_keys()
+D,share_known_T_full,0.04,computed
+D,share_known_lo,0.011038884327619805,computed
+D,share_known_hi,0.1346009068750702,computed
+D,k_in_training_table_a9,2,a9_energetics_all.csv in_training_table
+D,k_n_cations_1,0,computed
+D,k_n_cations_2,0,computed
+D,k_n_cations_3,50,computed
+D,n_distinct_families,39,a9_common.family_id
+D,largest_family_size,4,a9_common.family_id
+D,n_singleton_families,31,a9_common.family_id
+D,stoichiometry_classes,3c_7O:16; 3c_6O:11; 3c_5O:11; 3c_9O:6; 3c_4O:2; 3c_8O:2; 3c_10O:2,cation count and O count of the reduced formula
+D,k_reduced_reference_Ti2O3,5,a9_energetics_all.csv decomposition_recipe
+D,k_reduced_reference_SnO,8,a9_energetics_all.csv decomposition_recipe
+D,elem_share_Al,0.28,computed
+D,elem_share_Ga,0.06,computed
+D,elem_share_Sc,0.1,computed
+D,elem_share_Y,0.12,computed
+D,elem_share_La,0.06,computed
+D,elem_share_Zr,0.4,computed
+D,elem_share_Hf,0.4,computed
+D,elem_share_Ti,0.28,computed
+D,elem_share_Sn,0.3,computed
+D,elem_share_Si,0.14,computed
+D,elem_share_Ba,0.34,computed
+D,elem_share_Sr,0.24,computed
+D,elem_share_Ca,0.14,computed
+D,elem_share_Mg,0.14,computed
+CVAE_dep,n_candidates,53,computed
+CVAE_dep,n_unique_valid_pool,66,"a9_energetics_all.csv (CVAE_dep, full, chgnet rows)"
+CVAE_dep,n_eligible_14_cation,53,a9_energetics_all.csv (rows with decomposition energy)
+CVAE_dep,share_pool_eligible_14_cation,0.803030303030303,ratio of the two rows above
+CVAE_dep,k_known_T_full,2,b0_common.formula_key + known_keys()
+CVAE_dep,share_known_T_full,0.03773584905660377,computed
+CVAE_dep,share_known_lo,0.010410287275826845,computed
+CVAE_dep,share_known_hi,0.12754287197418354,computed
+CVAE_dep,k_in_training_table_a9,2,a9_energetics_all.csv in_training_table
+CVAE_dep,k_n_cations_1,0,computed
+CVAE_dep,k_n_cations_2,0,computed
+CVAE_dep,k_n_cations_3,53,computed
+CVAE_dep,n_distinct_families,35,a9_common.family_id
+CVAE_dep,largest_family_size,6,a9_common.family_id
+CVAE_dep,n_singleton_families,23,a9_common.family_id
+CVAE_dep,stoichiometry_classes,3c_5O:19; 3c_6O:14; 3c_4O:11; 3c_7O:7; 3c_8O:2,cation count and O count of the reduced formula
+CVAE_dep,k_reduced_reference_Ti2O3,11,a9_energetics_all.csv decomposition_recipe
+CVAE_dep,k_reduced_reference_SnO,10,a9_energetics_all.csv decomposition_recipe
+CVAE_dep,elem_share_Al,0.3018867924528302,computed
+CVAE_dep,elem_share_Ga,0.18867924528301888,computed
+CVAE_dep,elem_share_Sc,0.4528301886792453,computed
+CVAE_dep,elem_share_Y,0.1320754716981132,computed
+CVAE_dep,elem_share_La,0.09433962264150944,computed
+CVAE_dep,elem_share_Zr,0.41509433962264153,computed
+CVAE_dep,elem_share_Hf,0.20754716981132076,computed
+CVAE_dep,elem_share_Ti,0.41509433962264153,computed
+CVAE_dep,elem_share_Sn,0.20754716981132076,computed
+CVAE_dep,elem_share_Si,0.1509433962264151,computed
+CVAE_dep,elem_share_Ba,0.20754716981132076,computed
+CVAE_dep,elem_share_Sr,0.11320754716981132,computed
+CVAE_dep,elem_share_Ca,0.11320754716981132,computed
+CVAE_dep,elem_share_Mg,0.0,computed

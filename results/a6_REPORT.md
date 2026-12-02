@@ -1,4 +1,4 @@
-# a6 — Figures for MTCOMM-D-26-04679 (revision)
+# a6 — Figures
 
 **Agent 6 · figure production · every number traced to a deposited result file**
 

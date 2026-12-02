@@ -1,4 +1,4 @@
-# Stage-1 forensics, reproduction and correction — MTCOMM-D-26-04679
+# Stage-1 forensics, reproduction and correction
 
 Agent `a1`. Working directory `analysis/a1_stage1`, outputs in
 `results/` with prefix `a1_`.
@@ -98,7 +98,7 @@ I copied the project, ran `inverse_design_baseline.py` and `candidate_validation
 
 **Stage 1 does not have the Stage-2 reproducibility problem.** The pipeline is
 deterministic and the deposited artifacts are the ones the code produces. That is good
-news and should be stated in the response to reviewers.
+news and should be stated.
 
 ### 2.2 The manuscript tables, however, do not all match those CSVs
 
@@ -303,7 +303,7 @@ tables changed, and why — §3.1–3.3 give the three reasons in a citable form
 
 ---
 
-## Part 4 — Further inconsistencies the reviewers did **not** raise
+## Part 4 — Further inconsistencies
 
 ### 4.1 The published validation-gate counts sum to 23 for a 20-candidate batch
 
@@ -342,7 +342,7 @@ My recommendation (I): keep the per-dataset normalisation (V2), but say explicit
 Methods that `U_s` is a **within-dataset relative rank**, not an absolute stability, that
 it is not comparable across sources, and carry the `stability_metric_type` column into the
 published tables (I have done this in `tab:a1_corrected_top`). Anything stronger requires
-recomputing a single consistent energy for all records, which is outside a revision.
+recomputing a single consistent energy for all records, which is outside the scope of this audit.
 
 ### 4.3 One published Pareto-front member survives on a 2·10⁻¹⁶ rounding difference
 
@@ -374,8 +374,8 @@ so a "stability utility" of 0.9 there does not mean the compound is stable.
 Dy, Er, Ga, Gd, Ho, In, Lu, Nd, Pr, Sc, Sm, Tb, Tm, Yb are in the first but not the
 second, and Mn is in the second but not the first (C). So a Stage-2 candidate containing
 Er is "valid", while a Stage-1 candidate containing Er is flagged "less common ceramic
-screening element" and pushed to `expert_review_required`. Whichever list the revision
-keeps, it should be defined once and imported by both scripts.
+screening element" and pushed to `expert_review_required`. Whichever list is
+kept, it should be defined once and imported by both scripts.
 
 ### 4.6 Smaller items worth a sentence each
 
@@ -423,8 +423,7 @@ pack, gate summary for each variant), `a1_corrected_rho*_top50.csv`,
 ## Caution to the authors
 
 1. Stage 1 is reproducible; the **manuscript's Table 5 is not**, and two of its rows cite
-   material IDs absent from the deposited dataset. That must be fixed before resubmission
-   independently of anything a reviewer asked for.
+   material IDs absent from the deposited dataset. That must be fixed.
 2. Do not describe the corrected screen with Eq. (3). Print the itemised rules (§1) or,
    if you adopt V2, print `S = 0.5·U_s + 0.5·U_g` and say so consistently for all three
    sources.

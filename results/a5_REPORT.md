@@ -1,6 +1,6 @@
 # Agent 5 — Independent, composition-only property surrogates
 
-**Scope.** Two reviewer objections converge on one fix: the paper's "target-proximity
+**Scope.** Two problems converge on one fix: the paper's "target-proximity
 score" (`0.5*conditions[idx,0] + 0.5*conditions[idx,1]`, the audit brief) carries
 no information about the *candidate*, and the paper's title promises dielectric design
 while the pipeline never evaluates permittivity. This deliverable builds three
@@ -171,7 +171,7 @@ applies to the dielectric pool):
   open-shell Ti³⁺ or Sn²⁺ — those oxidation states plausibly narrow the gap, and
   the surrogate (trained on real DFT gaps) is picking up a version of that same
   signal, without ever being told about oxidation states directly. **This should
-  be read as corroborating evidence for the reviewers' concern, not a clean
+  be read as corroborating evidence for the concern, not a clean
   refutation of it** — the surrogate's band-gap R² on non-zero gaps is only 0.72,
   so individual low-gap calls should be verified with DFT before being treated as
   ground truth.
@@ -284,7 +284,7 @@ properties), `a5_rediscovery_summary.json` (aggregate counts), and
    ties between two plausible candidates.
 4. **Rediscovery test**: supports the claim "a composition-only, property-targeted
    search lands in the right chemical family" but does **not** support the claim
-   "recovers the exact known-best material." State it that way in the revision.
+   "recovers the exact known-best material." State it that way.
 
 ## Files delivered (all under `results/`, `a5_` prefix)
 

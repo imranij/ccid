@@ -1,0 +1,394 @@
+{
+ "raw_files": {
+  "castelli_perovskites": {
+   "file": "shared_datasets/matminer/castelli_perovskites.json.gz",
+   "sha256": "fc8b44d7213515f9bc2ef3a5a5d3e4b946b321c1311f14c8be31f857b61b10d7",
+   "raw_rows": 18928,
+   "columns": [
+    "fermi level",
+    "fermi width",
+    "e_form",
+    "gap is direct",
+    "structure",
+    "mu_b",
+    "formula",
+    "vbm",
+    "cbm",
+    "gap gllbsc"
+   ]
+  },
+  "wolverton_oxides": {
+   "file": "shared_datasets/matminer/wolverton_oxides.json.gz",
+   "sha256": "3e66c2a5bd23dac335f045210258ca14babf730824bf989b0127640c24bcb78b",
+   "raw_rows": 4914,
+   "columns": [
+    "formula",
+    "atom a",
+    "atom b",
+    "lowest distortion",
+    "e_form",
+    "e_hull",
+    "mu_b",
+    "vpa",
+    "gap pbe",
+    "a",
+    "b",
+    "c",
+    "alpha",
+    "beta",
+    "gamma",
+    "e_form oxygen"
+   ]
+  },
+  "double_perovskites_gap": {
+   "file": "shared_datasets/matminer/double_perovskites_gap.json.gz",
+   "sha256": "746072db995ec46f44b67c3f55fccdc24a7ec6233be1b96cc52dab8db4bf0ba4",
+   "raw_rows": 1306,
+   "columns": [
+    "formula",
+    "a_1",
+    "b_1",
+    "a_2",
+    "b_2",
+    "gap gllbsc"
+   ]
+  }
+ },
+ "wolverton_dup_keys": 2268,
+ "wolverton_dup_keys_that_are_AB_swaps_of_two_rows": 2268,
+ "wolverton_rows_per_key_max": 2,
+ "wolverton_rows_with_Te": 141,
+ "wolverton_Te_rows_Te_on_B_site": 69,
+ "castelli_anion_classes": {
+  "NO": 5202,
+  "FO": 2601,
+  "OS": 2601,
+  "FNO": 2601,
+  "O": 2601,
+  "N": 2601,
+  "NOTe": 206,
+  "NTe": 103,
+  "OTe": 103,
+  "FOTe": 103,
+  "FNOTe": 103,
+  "OSTe": 103
+ },
+ "castelli_rows_with_Te": 721,
+ "castelli_dup_keys": 9282,
+ "castelli_dup_keys_first_two_sites_swapped": 9282,
+ "double_dup_keys": 90,
+ "double_dup_max_abs_gap_difference_eV": 1.3338380849999998,
+ "full_table": {
+  "castelli_perovskites": {
+   "records": 18928,
+   "distinct_formulas": 9646,
+   "other_anion_rows": 16327,
+   "other_anion_share": 0.8625845308537616,
+   "rows_without_O": 2704,
+   "pure_oxide_rows": 2601,
+   "not_pure_oxide_rows": 16327,
+   "gap_zero_rows": 18193,
+   "gap_zero_share": 0.9611686390532544,
+   "formulas_in_more_than_one_row": 9282,
+   "rows_in_duplicated_formulas": 18564,
+   "max_rows_per_formula": 2,
+   "mean_rows_per_formula": 1.9622641509433962,
+   "pure_oxide_gap_zero_rows": 2440,
+   "pure_oxide_rows_gap_positive": 161,
+   "gap_positive_rows": 735,
+   "gap_positive_rows_pure_oxide": 161,
+   "gap_zero_rows_pure_oxide": 2440
+  },
+  "wolverton_oxides": {
+   "records": 4914,
+   "distinct_formulas": 2646,
+   "other_anion_rows": 141,
+   "other_anion_share": 0.028693528693528692,
+   "rows_without_O": 0,
+   "pure_oxide_rows": 4773,
+   "not_pure_oxide_rows": 141,
+   "gap_zero_rows": 3893,
+   "gap_zero_share": 0.7922262922262923,
+   "formulas_in_more_than_one_row": 2268,
+   "rows_in_duplicated_formulas": 4536,
+   "max_rows_per_formula": 2,
+   "mean_rows_per_formula": 1.8571428571428572,
+   "pure_oxide_gap_zero_rows": 3764,
+   "pure_oxide_rows_gap_positive": 1009,
+   "gap_positive_rows": 1021,
+   "gap_positive_rows_pure_oxide": 1009,
+   "gap_zero_rows_pure_oxide": 3764
+  },
+  "double_perovskites_gap": {
+   "records": 1306,
+   "distinct_formulas": 1216,
+   "other_anion_rows": 0,
+   "other_anion_share": 0.0,
+   "rows_without_O": 0,
+   "pure_oxide_rows": 1306,
+   "not_pure_oxide_rows": 0,
+   "gap_zero_rows": 0,
+   "gap_zero_share": 0.0,
+   "formulas_in_more_than_one_row": 90,
+   "rows_in_duplicated_formulas": 180,
+   "max_rows_per_formula": 2,
+   "mean_rows_per_formula": 1.074013157894737,
+   "pure_oxide_gap_zero_rows": 0,
+   "pure_oxide_rows_gap_positive": 1306,
+   "gap_positive_rows": 1306,
+   "gap_positive_rows_pure_oxide": 1306,
+   "gap_zero_rows_pure_oxide": 0
+  },
+  "all": {
+   "records": 25148,
+   "distinct_formulas": 12150,
+   "other_anion_rows": 16468,
+   "other_anion_share": 0.6548433275011929,
+   "rows_without_O": 2704,
+   "pure_oxide_rows": 8680,
+   "not_pure_oxide_rows": 16468,
+   "gap_zero_rows": 22086,
+   "gap_zero_share": 0.878240814378877,
+   "formulas_in_more_than_one_row": 10519,
+   "rows_in_duplicated_formulas": 23517,
+   "max_rows_per_formula": 4,
+   "mean_rows_per_formula": 2.0697942386831274,
+   "pure_oxide_gap_zero_rows": 6204,
+   "pure_oxide_rows_gap_positive": 2476,
+   "gap_positive_rows": 3062,
+   "gap_positive_rows_pure_oxide": 2476,
+   "gap_zero_rows_pure_oxide": 6204
+  }
+ },
+ "full_table_key_overlap": {
+  "C&W": 1358,
+  "C&D": 0,
+  "W&D": 0
+ },
+ "full_table_key_in_all_three": 0,
+ "full_table_keys_in_more_than_one_source": 1358,
+ "known_formulas_file_rows": 12150,
+ "leakage_recomputed": {
+  "n_train": 20118,
+  "n_val": 2514,
+  "n_test": 2516,
+  "test_rows_formula_in_train": 1996,
+  "share_test": 0.7933227344992051,
+  "val_rows_formula_in_train": 2021,
+  "share_val": 0.8038981702466189,
+  "distinct_test_keys": 2340,
+  "distinct_test_keys_in_train": 1916
+ },
+ "leakage_file": {
+  "test_composition_mse_formula_in_train": 0.04529555658539216,
+  "test_composition_mse_formula_not_in_train": 0.046290736072338544,
+  "test_composition_mse_all": 0.045339934208055745,
+  "train_seed_for_mse": 0
+ },
+ "T_ox_formulas": 3809,
+ "T_ox_formulas_per_source": {
+  "castelli_perovskites": 1326,
+  "wolverton_oxides": 2573,
+  "double_perovskites_gap": 1216
+ },
+ "T_ox_n_sources": {
+  "1": 2503,
+  "2": 1306
+ },
+ "T_ox_source_combinations": {
+  "castelli_perovskites;wolverton_oxides": 1306,
+  "wolverton_oxides": 1267,
+  "double_perovskites_gap": 1216,
+  "castelli_perovskites": 20
+ },
+ "pure_oxide_rows_per_source": {
+  "castelli_perovskites": 2601,
+  "wolverton_oxides": 4773,
+  "double_perovskites_gap": 1306
+ },
+ "pure_oxide_distinct_keys_per_source": {
+  "castelli_perovskites": 1326,
+  "wolverton_oxides": 2573,
+  "double_perovskites_gap": 1216
+ },
+ "pure_oxide_distinct_keys_all": 3809,
+ "positive_gap_oxide_formulas_per_source": {
+  "castelli_perovskites": 131,
+  "wolverton_oxides": 629,
+  "double_perovskites_gap": 1216
+ },
+ "T_ox_u_g_positive": 1875,
+ "T_ox_u_g_ge_0p5": 896,
+ "T_ox_low_hull": 452,
+ "T_ox_with_wolverton_e_hull": 2573,
+ "T_ox_families": 199,
+ "T_ox_by_split": {
+  "train": {
+   "n": 2666,
+   "castelli_perovskites": 938,
+   "wolverton_oxides": 1799,
+   "double_perovskites_gap": 855,
+   "multi_source": 926,
+   "ncat1": 51,
+   "ncat2": 1760,
+   "ncat3": 136,
+   "ncat4": 719,
+   "u_g_pos": 1314,
+   "wide_gap": 627,
+   "low_hull": 315,
+   "families": 199
+  },
+  "val": {
+   "n": 380,
+   "castelli_perovskites": 142,
+   "wolverton_oxides": 264,
+   "double_perovskites_gap": 113,
+   "multi_source": 139,
+   "ncat1": 8,
+   "ncat2": 259,
+   "ncat3": 28,
+   "ncat4": 85,
+   "u_g_pos": 179,
+   "wide_gap": 90,
+   "low_hull": 47,
+   "families": 125
+  },
+  "test": {
+   "n": 763,
+   "castelli_perovskites": 246,
+   "wolverton_oxides": 510,
+   "double_perovskites_gap": 248,
+   "multi_source": 241,
+   "ncat1": 9,
+   "ncat2": 506,
+   "ncat3": 33,
+   "ncat4": 215,
+   "u_g_pos": 382,
+   "wide_gap": 179,
+   "low_hull": 90,
+   "families": 167
+  },
+  "all": {
+   "n": 3809,
+   "castelli_perovskites": 1326,
+   "wolverton_oxides": 2573,
+   "double_perovskites_gap": 1216,
+   "multi_source": 1306,
+   "ncat1": 68,
+   "ncat2": 2525,
+   "ncat3": 197,
+   "ncat4": 1019,
+   "u_g_pos": 1875,
+   "wide_gap": 896,
+   "low_hull": 452,
+   "families": 199
+  }
+ },
+ "T_ox_by_split_family": {
+  "train": 2713,
+  "test": 731,
+  "val": 365
+ },
+ "test_wide_gap_by_ncat": {
+  "2": 68,
+  "3": 11,
+  "4": 100
+ },
+ "test_low_hull_by_ncat": {
+  "2": 90
+ },
+ "test_low_hull_sources": {
+  "wolverton_oxides": 68,
+  "castelli_perovskites;wolverton_oxides": 22
+ },
+ "ncat4_sources": {
+  "double_perovskites_gap": 1019
+ },
+ "ncat_by_source_combo": {
+  "castelli_perovskites": {
+   "1": 3,
+   "2": 17
+  },
+  "castelli_perovskites;wolverton_oxides": {
+   "1": 48,
+   "2": 1258
+  },
+  "double_perovskites_gap": {
+   "3": 197,
+   "4": 1019
+  },
+  "wolverton_oxides": {
+   "1": 17,
+   "2": 1250
+  }
+ },
+ "u_g_pos_by_ncat": {
+  "1": 21,
+  "2": 638,
+  "3": 197,
+  "4": 1019
+ },
+ "wide_gap_by_ncat": {
+  "1": 3,
+  "2": 284,
+  "3": 87,
+  "4": 522
+ },
+ "dev_formulas": 3046,
+ "dev_formulas_all_whitelist": 1049,
+ "test_formulas_all_whitelist": 260,
+ "T_ox_elements": 73,
+ "whitelist_cations": 40,
+ "closed_shell_cations": [
+  "Al",
+  "Ba",
+  "Bi",
+  "Ca",
+  "Ce",
+  "Ga",
+  "Hf",
+  "In",
+  "K",
+  "La",
+  "Li",
+  "Lu",
+  "Mg",
+  "Mo",
+  "Na",
+  "Nb",
+  "Sc",
+  "Si",
+  "Sn",
+  "Sr",
+  "Ta",
+  "Ti",
+  "W",
+  "Y",
+  "Zn",
+  "Zr"
+ ],
+ "n_closed_shell": 26,
+ "ox_table_cations_not_in_whitelist": [
+  "Be",
+  "Cr",
+  "Cs",
+  "Ge",
+  "Mn",
+  "Rb",
+  "V"
+ ],
+ "high_risk": [
+  "As",
+  "Be",
+  "Cd",
+  "Hg",
+  "Pb",
+  "Po",
+  "Pu",
+  "Ra",
+  "Th",
+  "Tl",
+  "U"
+ ],
+ "whitelist_high_risk_overlap": []
+}

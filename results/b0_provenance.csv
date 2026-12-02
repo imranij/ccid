@@ -1,0 +1,4 @@
+source,records,distinct_formulas,pure_oxide_records,distinct_oxide_formulas,oxide_formulas_gap_positive,stability_quantity,gap_quantity
+castelli_perovskites,18928,9646,2601,1326,131,"heat of formation e_form (eV, per formula record as supplied)",GLLB-SC gap (eV)
+double_perovskites_gap,1306,1216,1306,1216,1216,not supplied,GLLB-SC gap (eV)
+wolverton_oxides,4914,2646,4773,2573,629,energy above hull e_hull (eV per atom),PBE gap (eV)

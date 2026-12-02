@@ -2,12 +2,12 @@
 """
 a4_dgx_umlip_screen.py
 ======================
-Full-scale universal-MLIP stability screen for the Composition-CVAE candidates of
-MTCOMM-D-26-04679, written to be run by the authors on their own DGX hardware.
+Full-scale universal-MLIP stability screen for the Composition-CVAE candidates,
+written to be run by the authors on their own DGX hardware.
 
 WHY THIS SCRIPT EXISTS
 ----------------------
-The analysis delivered with the revision was produced on a 2-CPU sandbox with no access
+The analysis in this repository was produced on a 2-CPU sandbox with no access
 to any structure or thermodynamics database (every OPTIMADE endpoint was blocked). Two
 things therefore could NOT be done there and CAN be done on the DGX:
 

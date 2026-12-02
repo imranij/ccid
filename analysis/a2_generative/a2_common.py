@@ -1,4 +1,4 @@
-"""Shared harness for the a2 generative-model control experiments (MTCOMM-D-26-04679).
+"""Shared harness for the a2 generative-model control experiments.
 
 Every filter used here is imported from the project's own modules
 (`composition_cvae_common.py`, `generate_composition_candidates.py`) so that the

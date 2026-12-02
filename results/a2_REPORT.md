@@ -1,6 +1,6 @@
 # a2 — Composition-CVAE: reproduction, controls, and what the generator demonstrably does
 
-Agent a2, MTCOMM-D-26-04679. All numbers below were **computed** by the scripts in
+Agent a2. All numbers below were **computed** by the scripts in
 `analysis/a2_generative/` on the deposited checkpoint
 `dgx/outputs_dgx/composition_cvae_checkpoint.pt`, unless explicitly labelled
 "read from file" or "interpretation". Every candidate passes through the project's own
@@ -21,7 +21,7 @@ baselines are filtered identically to the manuscript's candidates.
    and filter path, gives **72.7 % validity and 11,821 unique valid formulas**, versus
    the CVAE's **33.0 % and 69**. The CVAE is beaten by random selection by 2.2× on
    validity and by 171× on unique formulas. Validity is a property of the rule-based
-   post-filter, exactly as Reviewer 2 suspects — and the learned model makes it *worse*.
+   post-filter, as the controls show — and the learned model makes it *worse*.
 3. **Conditioning does steer chemistry — strongly.** `I(condition cell; decoded formula)`
    = 3.04 bits out of a maximum 3.58 (permutation null 0.012 bits); 96 % of samples
    change formula when only the condition changes. So the paper's qualitative claim
@@ -258,8 +258,7 @@ item 7 proposed that the ~66 unique formulas are structurally forced by the top-
 six orders of magnitude larger than what the model produces, and a random sampler
 through the identical decoder covers 9 % of it. The correct diagnosis is *complete
 posterior collapse*: a 32-dimensional latent carrying a quarter of a bit, and a decoder
-that is a near-deterministic function of the 2-dimensional condition. This matters for
-the revision because the two diagnoses call for different fixes — a coarse decoder would
+that is a near-deterministic function of the 2-dimensional condition. This matters because the two diagnoses call for different fixes — a coarse decoder would
 be fixed by a finer stoichiometry decoder; posterior collapse requires a different
 objective (e.g. KL annealing that actually binds, per-dimension free bits, a
 mean-reduced reconstruction term, or a discrete/autoregressive composition decoder).
@@ -269,7 +268,7 @@ LaTeX: `a2_table5_diversity.tex`. Data: `a2_diversity_sweeps.csv`,
 
 ---
 
-## 6. A filter-accounting problem the reviewers have not yet raised (`a2_whitelist_masking.py`)
+## 6. A filter-accounting problem (`a2_whitelist_masking.py`)
 
 In the reproduced 20,000-sample run, only **108** candidates are reported with status
 "risk elements present". But **3,304 samples (16.5 %)** contain at least one element
@@ -285,8 +284,7 @@ proposes elements the authors consider unsuitable.
 
 ## 7. What I would warn the authors about
 
-1. **Do not publish the current Table without the random baseline.** Any reviewer who
-   spends an afternoon will find that uniform sampling from `COMMON_CERAMIC_ELEMENTS`
+1. **Do not publish the current Table without the random baseline.** A short check will find that uniform sampling from `COMMON_CERAMIC_ELEMENTS`
    beats the model on every reported metric. It is far better to report this yourselves,
    reframe validity as a property of the post-filter, and state what the model adds
    (concentration on a small set of ceramic cations) and what it costs (171× diversity).
@@ -302,8 +300,8 @@ proposes elements the authors consider unsuitable.
    numbers, and Al₂ZrHfO₇ "scoring 1.000" means only that both of its condition draws
    clipped at 1.0.
 5. **Do not describe the low uniqueness as an artefact of the decoder.** It is
-   posterior collapse, and it is measurable (31/32 dead dimensions). Saying "coarse
-   decoder" in the rebuttal would be falsifiable in one command.
+   posterior collapse, and it is measurable (31/32 dead dimensions). Describing it as a "coarse
+   decoder" would be falsifiable in one command.
 6. **"Novelty ≈ 97 %" is not a strength.** Random element selection attains 99.8 %
    novelty on the same test, because the test is only "canonical formula not in the
    25,148-row known table". Novelty at this definition measures nothing about the model.

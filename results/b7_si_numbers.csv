@@ -1,0 +1,672 @@
+name,value,file,column
+floor nats per batch,16.0,results/b3_clamp_summary.json,floor_nats_per_batch
+batch size,128,results/b3_clamp_summary.json,batch_size
+per-sample KL at which a full batch hits the floor,0.125,results/b3_clamp_summary.json,per_sample_kl_at_which_full_batch_hits_floor
+training records,20118,results/b3_clamp_summary.json,n_train
+full batches per epoch,157,results/b3_clamp_summary.json,n_full_batches_per_epoch
+last batch size,22,results/b3_clamp_summary.json,last_batch_size
+per-sample KL at which last batch hits floor,0.727,results/b3_clamp_summary.json,per_sample_kl_at_which_last_batch_hits_floor
+GPU run: min epoch-mean KL per full batch,21.3,results/b3_clamp_summary.json,runs.batch_floor_b0.1_dgx.min_train_kl_per_full_batch
+GPU run: epoch of min,105,results/b3_clamp_summary.json,runs.batch_floor_b0.1_dgx.epoch_of_min
+GPU run: final KL per full batch,22.3,results/b3_clamp_summary.json,runs.batch_floor_b0.1_dgx.final_train_kl_per_full_batch
+GPU run: epochs (of 150) with mean below floor,0,results/b3_clamp_summary.json,runs.batch_floor_b0.1_dgx.epochs_full_batch_mean_below_floor
+CPU run: min epoch-mean KL per full batch,20.9,results/b3_clamp_summary.json,runs.batch_floor_b0.1_cpu.min_train_kl_per_full_batch
+CPU run: epochs with mean below floor,0,results/b3_clamp_summary.json,runs.batch_floor_b0.1_cpu.epochs_full_batch_mean_below_floor
+first epoch last-batch estimate below floor,15,results/b3_clamp_summary.json,runs.batch_floor_b0.1_dgx.first_epoch_last_batch_est_below_floor
+epochs last-batch estimate below floor,136,results/b3_clamp_summary.json,runs.batch_floor_b0.1_dgx.epochs_last_batch_est_below_floor
+GPU checkpoint: simulated full-batch share below floor (%),0.54,results/b3_clamp_summary.json,runs.batch_floor_b0.1_dgx.final_checkpoint_per_batch.full_batch_share_below_floor
+CPU checkpoint: simulated full-batch share below floor (%),0.79,results/b3_clamp_summary.json,runs.batch_floor_b0.1_cpu.final_checkpoint_per_batch.full_batch_share_below_floor
+simulated full batches,20096,results/b3_clamp_summary.json,final_checkpoint_per_batch.n_full_batches_simulated
+beta_max 0.01 batch floor: min KL per full batch,216.2,results/b3_clamp_summary.json,runs.batch_floor_b0.01_cpu.min_train_kl_per_full_batch
+beta_max 0.01 batch floor: epochs last batch below,0,results/b3_clamp_summary.json,runs.batch_floor_b0.01_cpu.epochs_last_batch_est_below_floor
+none|0.1|normal kl_total_train mean,0.1670828075761232,results/b3_collapse_cells.csv,kl_total_train_mean (row none|0.1|normal)
+none|0.1|normal au_kl_0.01 mean,1.0,results/b3_collapse_cells.csv,au_kl_0.01_mean (row none|0.1|normal)
+none|0.1|normal au_kl_lambda+0.01 mean,1.0,results/b3_collapse_cells.csv,au_kl_lambda+0.01_mean (row none|0.1|normal)
+none|0.1|normal decoder_dims_sd_gt_1e-4 mean,1.0,results/b3_collapse_cells.csv,decoder_dims_sd_gt_1e-4_mean (row none|0.1|normal)
+none|0.1|normal decoder_sd_over_z mean,0.0003880399453919,results/b3_collapse_cells.csv,decoder_sd_over_z_mean (row none|0.1|normal)
+none|0.1|normal agg_post_kl_moment mean,2.332675418979183e-06,results/b3_collapse_cells.csv,agg_post_kl_moment_mean (row none|0.1|normal)
+none|0.1|normal distinct_valid_top4 mean,1.3333333333333333,results/b3_collapse_cells.csv,distinct_valid_top4_mean (row none|0.1|normal)
+none|0.1|normal test_composition_mse mean,0.1275638174492654,results/b3_collapse_cells.csv,test_composition_mse_mean (row none|0.1|normal)
+none|0.1|normal n_seeds,3,results/b3_collapse_cells.csv,n_seeds (row none|0.1|normal)
+batch_total|0.1|normal kl_total_train mean,0.1724546164336259,results/b3_collapse_cells.csv,kl_total_train_mean (row batch_total|0.1|normal)
+batch_total|0.1|normal au_kl_0.01 mean,1.0,results/b3_collapse_cells.csv,au_kl_0.01_mean (row batch_total|0.1|normal)
+batch_total|0.1|normal au_kl_lambda+0.01 mean,1.0,results/b3_collapse_cells.csv,au_kl_lambda+0.01_mean (row batch_total|0.1|normal)
+batch_total|0.1|normal decoder_dims_sd_gt_1e-4 mean,1.0,results/b3_collapse_cells.csv,decoder_dims_sd_gt_1e-4_mean (row batch_total|0.1|normal)
+batch_total|0.1|normal decoder_sd_over_z mean,0.0004090568691026,results/b3_collapse_cells.csv,decoder_sd_over_z_mean (row batch_total|0.1|normal)
+batch_total|0.1|normal agg_post_kl_moment mean,2.5821309261429745e-06,results/b3_collapse_cells.csv,agg_post_kl_moment_mean (row batch_total|0.1|normal)
+batch_total|0.1|normal distinct_valid_top4 mean,1.0,results/b3_collapse_cells.csv,distinct_valid_top4_mean (row batch_total|0.1|normal)
+batch_total|0.1|normal test_composition_mse mean,0.1270988802462579,results/b3_collapse_cells.csv,test_composition_mse_mean (row batch_total|0.1|normal)
+batch_total|0.1|normal n_seeds,1,results/b3_collapse_cells.csv,n_seeds (row batch_total|0.1|normal)
+per_dim|0.1|normal kl_total_train mean,14.240536913977978,results/b3_collapse_cells.csv,kl_total_train_mean (row per_dim|0.1|normal)
+per_dim|0.1|normal au_kl_0.01 mean,32.0,results/b3_collapse_cells.csv,au_kl_0.01_mean (row per_dim|0.1|normal)
+per_dim|0.1|normal au_kl_lambda+0.01 mean,0.0,results/b3_collapse_cells.csv,au_kl_lambda+0.01_mean (row per_dim|0.1|normal)
+per_dim|0.1|normal decoder_dims_sd_gt_1e-4 mean,32.0,results/b3_collapse_cells.csv,decoder_dims_sd_gt_1e-4_mean (row per_dim|0.1|normal)
+per_dim|0.1|normal decoder_sd_over_z mean,0.0045042256824672,results/b3_collapse_cells.csv,decoder_sd_over_z_mean (row per_dim|0.1|normal)
+per_dim|0.1|normal agg_post_kl_moment mean,0.1654563720793864,results/b3_collapse_cells.csv,agg_post_kl_moment_mean (row per_dim|0.1|normal)
+per_dim|0.1|normal distinct_valid_top4 mean,448.0,results/b3_collapse_cells.csv,distinct_valid_top4_mean (row per_dim|0.1|normal)
+per_dim|0.1|normal test_composition_mse mean,0.0537200779528231,results/b3_collapse_cells.csv,test_composition_mse_mean (row per_dim|0.1|normal)
+per_dim|0.1|normal n_seeds,1,results/b3_collapse_cells.csv,n_seeds (row per_dim|0.1|normal)
+none|0.01|normal kl_total_train mean,1.7023200305269566,results/b3_collapse_cells.csv,kl_total_train_mean (row none|0.01|normal)
+none|0.01|normal au_kl_0.01 mean,2.0,results/b3_collapse_cells.csv,au_kl_0.01_mean (row none|0.01|normal)
+none|0.01|normal au_kl_lambda+0.01 mean,2.0,results/b3_collapse_cells.csv,au_kl_lambda+0.01_mean (row none|0.01|normal)
+none|0.01|normal decoder_dims_sd_gt_1e-4 mean,2.0,results/b3_collapse_cells.csv,decoder_dims_sd_gt_1e-4_mean (row none|0.01|normal)
+none|0.01|normal decoder_sd_over_z mean,0.001934296490314,results/b3_collapse_cells.csv,decoder_sd_over_z_mean (row none|0.01|normal)
+none|0.01|normal agg_post_kl_moment mean,6.412866714899613e-05,results/b3_collapse_cells.csv,agg_post_kl_moment_mean (row none|0.01|normal)
+none|0.01|normal distinct_valid_top4 mean,9.666666666666666,results/b3_collapse_cells.csv,distinct_valid_top4_mean (row none|0.01|normal)
+none|0.01|normal test_composition_mse mean,0.0788153900819665,results/b3_collapse_cells.csv,test_composition_mse_mean (row none|0.01|normal)
+none|0.01|normal n_seeds,3,results/b3_collapse_cells.csv,n_seeds (row none|0.01|normal)
+batch_total|0.01|normal kl_total_train mean,1.703127071436927,results/b3_collapse_cells.csv,kl_total_train_mean (row batch_total|0.01|normal)
+batch_total|0.01|normal au_kl_0.01 mean,2.0,results/b3_collapse_cells.csv,au_kl_0.01_mean (row batch_total|0.01|normal)
+batch_total|0.01|normal au_kl_lambda+0.01 mean,2.0,results/b3_collapse_cells.csv,au_kl_lambda+0.01_mean (row batch_total|0.01|normal)
+batch_total|0.01|normal decoder_dims_sd_gt_1e-4 mean,2.0,results/b3_collapse_cells.csv,decoder_dims_sd_gt_1e-4_mean (row batch_total|0.01|normal)
+batch_total|0.01|normal decoder_sd_over_z mean,0.0020064893178641,results/b3_collapse_cells.csv,decoder_sd_over_z_mean (row batch_total|0.01|normal)
+batch_total|0.01|normal agg_post_kl_moment mean,2.9802870801495795e-05,results/b3_collapse_cells.csv,agg_post_kl_moment_mean (row batch_total|0.01|normal)
+batch_total|0.01|normal distinct_valid_top4 mean,11.0,results/b3_collapse_cells.csv,distinct_valid_top4_mean (row batch_total|0.01|normal)
+batch_total|0.01|normal test_composition_mse mean,0.0793406752979054,results/b3_collapse_cells.csv,test_composition_mse_mean (row batch_total|0.01|normal)
+batch_total|0.01|normal n_seeds,1,results/b3_collapse_cells.csv,n_seeds (row batch_total|0.01|normal)
+per_dim|0.01|normal kl_total_train mean,14.81184226108616,results/b3_collapse_cells.csv,kl_total_train_mean (row per_dim|0.01|normal)
+per_dim|0.01|normal au_kl_0.01 mean,32.0,results/b3_collapse_cells.csv,au_kl_0.01_mean (row per_dim|0.01|normal)
+per_dim|0.01|normal au_kl_lambda+0.01 mean,0.0,results/b3_collapse_cells.csv,au_kl_lambda+0.01_mean (row per_dim|0.01|normal)
+per_dim|0.01|normal decoder_dims_sd_gt_1e-4 mean,32.0,results/b3_collapse_cells.csv,decoder_dims_sd_gt_1e-4_mean (row per_dim|0.01|normal)
+per_dim|0.01|normal decoder_sd_over_z mean,0.0052927159704267,results/b3_collapse_cells.csv,decoder_sd_over_z_mean (row per_dim|0.01|normal)
+per_dim|0.01|normal agg_post_kl_moment mean,0.0950109865274635,results/b3_collapse_cells.csv,agg_post_kl_moment_mean (row per_dim|0.01|normal)
+per_dim|0.01|normal distinct_valid_top4 mean,1145.3333333333333,results/b3_collapse_cells.csv,distinct_valid_top4_mean (row per_dim|0.01|normal)
+per_dim|0.01|normal test_composition_mse mean,0.0445653022630668,results/b3_collapse_cells.csv,test_composition_mse_mean (row per_dim|0.01|normal)
+per_dim|0.01|normal n_seeds,3,results/b3_collapse_cells.csv,n_seeds (row per_dim|0.01|normal)
+none|0.1|zero kl_total_train mean,0.2776536522709587,results/b3_collapse_cells.csv,kl_total_train_mean (row none|0.1|zero)
+none|0.1|zero au_kl_0.01 mean,1.0,results/b3_collapse_cells.csv,au_kl_0.01_mean (row none|0.1|zero)
+none|0.1|zero au_kl_lambda+0.01 mean,1.0,results/b3_collapse_cells.csv,au_kl_lambda+0.01_mean (row none|0.1|zero)
+none|0.1|zero decoder_dims_sd_gt_1e-4 mean,1.0,results/b3_collapse_cells.csv,decoder_dims_sd_gt_1e-4_mean (row none|0.1|zero)
+none|0.1|zero decoder_sd_over_z mean,0.0040153721347451,results/b3_collapse_cells.csv,decoder_sd_over_z_mean (row none|0.1|zero)
+none|0.1|zero agg_post_kl_moment mean,5.441072089666399e-06,results/b3_collapse_cells.csv,agg_post_kl_moment_mean (row none|0.1|zero)
+none|0.1|zero distinct_valid_top4 mean,0.0,results/b3_collapse_cells.csv,distinct_valid_top4_mean (row none|0.1|zero)
+none|0.1|zero test_composition_mse mean,0.1310084411942522,results/b3_collapse_cells.csv,test_composition_mse_mean (row none|0.1|zero)
+none|0.1|zero n_seeds,1,results/b3_collapse_cells.csv,n_seeds (row none|0.1|zero)
+none|0.1|noisy kl_total_train mean,0.3324430126584174,results/b3_collapse_cells.csv,kl_total_train_mean (row none|0.1|noisy)
+none|0.1|noisy au_kl_0.01 mean,1.0,results/b3_collapse_cells.csv,au_kl_0.01_mean (row none|0.1|noisy)
+none|0.1|noisy au_kl_lambda+0.01 mean,1.0,results/b3_collapse_cells.csv,au_kl_lambda+0.01_mean (row none|0.1|noisy)
+none|0.1|noisy decoder_dims_sd_gt_1e-4 mean,1.0,results/b3_collapse_cells.csv,decoder_dims_sd_gt_1e-4_mean (row none|0.1|noisy)
+none|0.1|noisy decoder_sd_over_z mean,0.0053246165625751,results/b3_collapse_cells.csv,decoder_sd_over_z_mean (row none|0.1|noisy)
+none|0.1|noisy agg_post_kl_moment mean,0.0021042636940097,results/b3_collapse_cells.csv,agg_post_kl_moment_mean (row none|0.1|noisy)
+none|0.1|noisy distinct_valid_top4 mean,5.0,results/b3_collapse_cells.csv,distinct_valid_top4_mean (row none|0.1|noisy)
+none|0.1|noisy test_composition_mse mean,0.1297269985672021,results/b3_collapse_cells.csv,test_composition_mse_mean (row none|0.1|noisy)
+none|0.1|noisy n_seeds,1,results/b3_collapse_cells.csv,n_seeds (row none|0.1|noisy)
+deposited kl_total_train mean,0.1739234369225598,results/b3_collapse_cells.csv,kl_total_train_mean (row deposited)
+deposited au_kl_0.01 mean,1.0,results/b3_collapse_cells.csv,au_kl_0.01_mean (row deposited)
+deposited au_kl_lambda+0.01 mean,1.0,results/b3_collapse_cells.csv,au_kl_lambda+0.01_mean (row deposited)
+deposited decoder_dims_sd_gt_1e-4 mean,1.0,results/b3_collapse_cells.csv,decoder_dims_sd_gt_1e-4_mean (row deposited)
+deposited decoder_sd_over_z mean,0.0006513745174743,results/b3_collapse_cells.csv,decoder_sd_over_z_mean (row deposited)
+deposited agg_post_kl_moment mean,6.027397523540806e-08,results/b3_collapse_cells.csv,agg_post_kl_moment_mean (row deposited)
+deposited distinct_valid_top4 mean,3.0,results/b3_collapse_cells.csv,distinct_valid_top4_mean (row deposited)
+deposited test_composition_mse mean,0.1278573049081338,results/b3_collapse_cells.csv,test_composition_mse_mean (row deposited)
+deposited n_seeds,1,results/b3_collapse_cells.csv,n_seeds (row deposited)
+per_dim|0.01 distinct_valid_top4 sd,299.9672204313887,results/b3_collapse_cells.csv,distinct_valid_top4_sd
+none|0.1 KL sd,0.001806124281414,results/b3_collapse_cells.csv,kl_total_train_sd
+per-dim floor models: min KL per dimension,0.43,results/b3_collapse_table.csv,kl_per_dim_sorted (4 per-dimension models)
+per-dim floor models: max KL per dimension,0.47,results/b3_collapse_table.csv,kl_per_dim_sorted (4 per-dimension models)
+fb0.5_b0.1 distinct_valid_top4,448,results/b3_collapse_table.csv,distinct_valid_top4
+fb0.5_b0.01 distinct_valid_top4,1101,results/b3_collapse_table.csv,distinct_valid_top4
+b3_fb0.5_b0.01_s1 distinct_valid_top4,870,results/b3_collapse_table.csv,distinct_valid_top4
+b3_fb0.5_b0.01_s2 distinct_valid_top4,1465,results/b3_collapse_table.csv,distinct_valid_top4
+fb0.0_b0.1 distinct_valid_top4,1,results/b3_collapse_table.csv,distinct_valid_top4
+fb0.0_b0.01 distinct_valid_top4,7,results/b3_collapse_table.csv,distinct_valid_top4
+"decoder s.d. over z, per-dim beta 0.01 / none beta 0.1",13.6,results/b3_collapse_cells.csv,decoder_sd_over_z_mean ratio
+collapsed conditional models: min decoder s.d. over condition,0.012,results/b3_collapse_table.csv,decoder_sd_over_cond
+collapsed conditional models: max decoder s.d. over condition,0.018,results/b3_collapse_table.csv,decoder_sd_over_cond
+collapsed models: max moment aggregate KL,9.05039310167928e-05,results/b3_collapse_table.csv,agg_post_kl_moment
+unconditional control distinct decoded,13,results/b3_collapse_table.csv,distinct_decoded_top4
+collapsed beta 0.1 models validity min,0.0002,results/b3_collapse_table.csv,validity_top4
+collapsed beta 0.1 models validity max,0.19055,results/b3_collapse_table.csv,validity_top4
+largest KL s.d. among replicated cells,0.016,results/b3_collapse_cells.csv,kl_total_train_sd
+A all=all chgnet n,50.0,results/b4_stratified.csv,"n (arm A, all=all, chgnet)"
+A all=all chgnet median,0.08645,results/b4_stratified.csv,"median (arm A, all=all, chgnet)"
+A all=all chgnet k_le0,12.0,results/b4_stratified.csv,"k_le0 (arm A, all=all, chgnet)"
+A all=all chgnet share_le0,0.24,results/b4_stratified.csv,"share_le0 (arm A, all=all, chgnet)"
+A all=all chgnet wilson_lo,0.1429739139699173,results/b4_stratified.csv,"wilson_lo (arm A, all=all, chgnet)"
+A all=all chgnet wilson_hi,0.3741268375794292,results/b4_stratified.csv,"wilson_hi (arm A, all=all, chgnet)"
+A all=all mace n,50.0,results/b4_stratified.csv,"n (arm A, all=all, mace)"
+A all=all mace median,0.095485,results/b4_stratified.csv,"median (arm A, all=all, mace)"
+A all=all mace k_le0,12.0,results/b4_stratified.csv,"k_le0 (arm A, all=all, mace)"
+A all=all mace share_le0,0.24,results/b4_stratified.csv,"share_le0 (arm A, all=all, mace)"
+A all=all mace wilson_lo,0.1429739139699173,results/b4_stratified.csv,"wilson_lo (arm A, all=all, mace)"
+A all=all mace wilson_hi,0.3741268375794292,results/b4_stratified.csv,"wilson_hi (arm A, all=all, mace)"
+A best_structure_source=prototype chgnet n,14.0,results/b4_stratified.csv,"n (arm A, best_structure_source=prototype, chgnet)"
+A best_structure_source=prototype chgnet median,0.01681,results/b4_stratified.csv,"median (arm A, best_structure_source=prototype, chgnet)"
+A best_structure_source=prototype chgnet k_le0,6.0,results/b4_stratified.csv,"k_le0 (arm A, best_structure_source=prototype, chgnet)"
+A best_structure_source=prototype chgnet share_le0,0.4285714285714285,results/b4_stratified.csv,"share_le0 (arm A, best_structure_source=prototype, chgnet)"
+A best_structure_source=prototype chgnet wilson_lo,0.2138079890447412,results/b4_stratified.csv,"wilson_lo (arm A, best_structure_source=prototype, chgnet)"
+A best_structure_source=prototype chgnet wilson_hi,0.6740935542034926,results/b4_stratified.csv,"wilson_hi (arm A, best_structure_source=prototype, chgnet)"
+A best_structure_source=prototype mace n,14.0,results/b4_stratified.csv,"n (arm A, best_structure_source=prototype, mace)"
+A best_structure_source=prototype mace median,0.0233,results/b4_stratified.csv,"median (arm A, best_structure_source=prototype, mace)"
+A best_structure_source=prototype mace k_le0,6.0,results/b4_stratified.csv,"k_le0 (arm A, best_structure_source=prototype, mace)"
+A best_structure_source=prototype mace share_le0,0.4285714285714285,results/b4_stratified.csv,"share_le0 (arm A, best_structure_source=prototype, mace)"
+A best_structure_source=prototype mace wilson_lo,0.2138079890447412,results/b4_stratified.csv,"wilson_lo (arm A, best_structure_source=prototype, mace)"
+A best_structure_source=prototype mace wilson_hi,0.6740935542034926,results/b4_stratified.csv,"wilson_hi (arm A, best_structure_source=prototype, mace)"
+A best_structure_source=random chgnet n,36.0,results/b4_stratified.csv,"n (arm A, best_structure_source=random, chgnet)"
+A best_structure_source=random chgnet median,0.10303,results/b4_stratified.csv,"median (arm A, best_structure_source=random, chgnet)"
+A best_structure_source=random chgnet k_le0,6.0,results/b4_stratified.csv,"k_le0 (arm A, best_structure_source=random, chgnet)"
+A best_structure_source=random chgnet share_le0,0.1666666666666666,results/b4_stratified.csv,"share_le0 (arm A, best_structure_source=random, chgnet)"
+A best_structure_source=random chgnet wilson_lo,0.0787044759501811,results/b4_stratified.csv,"wilson_lo (arm A, best_structure_source=random, chgnet)"
+A best_structure_source=random chgnet wilson_hi,0.3189079431127946,results/b4_stratified.csv,"wilson_hi (arm A, best_structure_source=random, chgnet)"
+A best_structure_source=random mace n,36.0,results/b4_stratified.csv,"n (arm A, best_structure_source=random, mace)"
+A best_structure_source=random mace median,0.1161949999999999,results/b4_stratified.csv,"median (arm A, best_structure_source=random, mace)"
+A best_structure_source=random mace k_le0,6.0,results/b4_stratified.csv,"k_le0 (arm A, best_structure_source=random, mace)"
+A best_structure_source=random mace share_le0,0.1666666666666666,results/b4_stratified.csv,"share_le0 (arm A, best_structure_source=random, mace)"
+A best_structure_source=random mace wilson_lo,0.0787044759501811,results/b4_stratified.csv,"wilson_lo (arm A, best_structure_source=random, mace)"
+A best_structure_source=random mace wilson_hi,0.3189079431127946,results/b4_stratified.csv,"wilson_hi (arm A, best_structure_source=random, mace)"
+A known_in_T_full=known chgnet n,5.0,results/b4_stratified.csv,"n (arm A, known_in_T_full=known, chgnet)"
+A known_in_T_full=known chgnet median,0.0055,results/b4_stratified.csv,"median (arm A, known_in_T_full=known, chgnet)"
+A known_in_T_full=known chgnet k_le0,2.0,results/b4_stratified.csv,"k_le0 (arm A, known_in_T_full=known, chgnet)"
+A known_in_T_full=known chgnet share_le0,0.4,results/b4_stratified.csv,"share_le0 (arm A, known_in_T_full=known, chgnet)"
+A known_in_T_full=known chgnet wilson_lo,0.1176207742326478,results/b4_stratified.csv,"wilson_lo (arm A, known_in_T_full=known, chgnet)"
+A known_in_T_full=known chgnet wilson_hi,0.769275718723987,results/b4_stratified.csv,"wilson_hi (arm A, known_in_T_full=known, chgnet)"
+A known_in_T_full=known mace n,5.0,results/b4_stratified.csv,"n (arm A, known_in_T_full=known, mace)"
+A known_in_T_full=known mace median,0.00264,results/b4_stratified.csv,"median (arm A, known_in_T_full=known, mace)"
+A known_in_T_full=known mace k_le0,2.0,results/b4_stratified.csv,"k_le0 (arm A, known_in_T_full=known, mace)"
+A known_in_T_full=known mace share_le0,0.4,results/b4_stratified.csv,"share_le0 (arm A, known_in_T_full=known, mace)"
+A known_in_T_full=known mace wilson_lo,0.1176207742326478,results/b4_stratified.csv,"wilson_lo (arm A, known_in_T_full=known, mace)"
+A known_in_T_full=known mace wilson_hi,0.769275718723987,results/b4_stratified.csv,"wilson_hi (arm A, known_in_T_full=known, mace)"
+A known_in_T_full=novel chgnet n,45.0,results/b4_stratified.csv,"n (arm A, known_in_T_full=novel, chgnet)"
+A known_in_T_full=novel chgnet median,0.09368,results/b4_stratified.csv,"median (arm A, known_in_T_full=novel, chgnet)"
+A known_in_T_full=novel chgnet k_le0,10.0,results/b4_stratified.csv,"k_le0 (arm A, known_in_T_full=novel, chgnet)"
+A known_in_T_full=novel chgnet share_le0,0.2222222222222222,results/b4_stratified.csv,"share_le0 (arm A, known_in_T_full=novel, chgnet)"
+A known_in_T_full=novel chgnet wilson_lo,0.1254468553262639,results/b4_stratified.csv,"wilson_lo (arm A, known_in_T_full=novel, chgnet)"
+A known_in_T_full=novel chgnet wilson_hi,0.3626929217475629,results/b4_stratified.csv,"wilson_hi (arm A, known_in_T_full=novel, chgnet)"
+A known_in_T_full=novel mace n,45.0,results/b4_stratified.csv,"n (arm A, known_in_T_full=novel, mace)"
+A known_in_T_full=novel mace median,0.10718,results/b4_stratified.csv,"median (arm A, known_in_T_full=novel, mace)"
+A known_in_T_full=novel mace k_le0,10.0,results/b4_stratified.csv,"k_le0 (arm A, known_in_T_full=novel, mace)"
+A known_in_T_full=novel mace share_le0,0.2222222222222222,results/b4_stratified.csv,"share_le0 (arm A, known_in_T_full=novel, mace)"
+A known_in_T_full=novel mace wilson_lo,0.1254468553262639,results/b4_stratified.csv,"wilson_lo (arm A, known_in_T_full=novel, mace)"
+A known_in_T_full=novel mace wilson_hi,0.3626929217475629,results/b4_stratified.csv,"wilson_hi (arm A, known_in_T_full=novel, mace)"
+B all=all chgnet n,50.0,results/b4_stratified.csv,"n (arm B, all=all, chgnet)"
+B all=all chgnet median,0.0676799999999999,results/b4_stratified.csv,"median (arm B, all=all, chgnet)"
+B all=all chgnet k_le0,12.0,results/b4_stratified.csv,"k_le0 (arm B, all=all, chgnet)"
+B all=all chgnet share_le0,0.24,results/b4_stratified.csv,"share_le0 (arm B, all=all, chgnet)"
+B all=all chgnet wilson_lo,0.1429739139699173,results/b4_stratified.csv,"wilson_lo (arm B, all=all, chgnet)"
+B all=all chgnet wilson_hi,0.3741268375794292,results/b4_stratified.csv,"wilson_hi (arm B, all=all, chgnet)"
+B all=all mace n,50.0,results/b4_stratified.csv,"n (arm B, all=all, mace)"
+B all=all mace median,0.07948,results/b4_stratified.csv,"median (arm B, all=all, mace)"
+B all=all mace k_le0,9.0,results/b4_stratified.csv,"k_le0 (arm B, all=all, mace)"
+B all=all mace share_le0,0.18,results/b4_stratified.csv,"share_le0 (arm B, all=all, mace)"
+B all=all mace wilson_lo,0.0977019267023417,results/b4_stratified.csv,"wilson_lo (arm B, all=all, mace)"
+B all=all mace wilson_hi,0.3079605367430078,results/b4_stratified.csv,"wilson_hi (arm B, all=all, mace)"
+B best_structure_source=prototype chgnet n,13.0,results/b4_stratified.csv,"n (arm B, best_structure_source=prototype, chgnet)"
+B best_structure_source=prototype chgnet median,0.09923,results/b4_stratified.csv,"median (arm B, best_structure_source=prototype, chgnet)"
+B best_structure_source=prototype chgnet k_le0,4.0,results/b4_stratified.csv,"k_le0 (arm B, best_structure_source=prototype, chgnet)"
+B best_structure_source=prototype chgnet share_le0,0.3076923076923077,results/b4_stratified.csv,"share_le0 (arm B, best_structure_source=prototype, chgnet)"
+B best_structure_source=prototype chgnet wilson_lo,0.1268070365571051,results/b4_stratified.csv,"wilson_lo (arm B, best_structure_source=prototype, chgnet)"
+B best_structure_source=prototype chgnet wilson_hi,0.5763065681945096,results/b4_stratified.csv,"wilson_hi (arm B, best_structure_source=prototype, chgnet)"
+B best_structure_source=prototype mace n,13.0,results/b4_stratified.csv,"n (arm B, best_structure_source=prototype, mace)"
+B best_structure_source=prototype mace median,0.11335,results/b4_stratified.csv,"median (arm B, best_structure_source=prototype, mace)"
+B best_structure_source=prototype mace k_le0,5.0,results/b4_stratified.csv,"k_le0 (arm B, best_structure_source=prototype, mace)"
+B best_structure_source=prototype mace share_le0,0.3846153846153846,results/b4_stratified.csv,"share_le0 (arm B, best_structure_source=prototype, mace)"
+B best_structure_source=prototype mace wilson_lo,0.1770970779776257,results/b4_stratified.csv,"wilson_lo (arm B, best_structure_source=prototype, mace)"
+B best_structure_source=prototype mace wilson_hi,0.6447710848733431,results/b4_stratified.csv,"wilson_hi (arm B, best_structure_source=prototype, mace)"
+B best_structure_source=random chgnet n,37.0,results/b4_stratified.csv,"n (arm B, best_structure_source=random, chgnet)"
+B best_structure_source=random chgnet median,0.06624,results/b4_stratified.csv,"median (arm B, best_structure_source=random, chgnet)"
+B best_structure_source=random chgnet k_le0,8.0,results/b4_stratified.csv,"k_le0 (arm B, best_structure_source=random, chgnet)"
+B best_structure_source=random chgnet share_le0,0.2162162162162162,results/b4_stratified.csv,"share_le0 (arm B, best_structure_source=random, chgnet)"
+B best_structure_source=random chgnet wilson_lo,0.1138651199338559,results/b4_stratified.csv,"wilson_lo (arm B, best_structure_source=random, chgnet)"
+B best_structure_source=random chgnet wilson_hi,0.3719514839196916,results/b4_stratified.csv,"wilson_hi (arm B, best_structure_source=random, chgnet)"
+B best_structure_source=random mace n,37.0,results/b4_stratified.csv,"n (arm B, best_structure_source=random, mace)"
+B best_structure_source=random mace median,0.07835,results/b4_stratified.csv,"median (arm B, best_structure_source=random, mace)"
+B best_structure_source=random mace k_le0,4.0,results/b4_stratified.csv,"k_le0 (arm B, best_structure_source=random, mace)"
+B best_structure_source=random mace share_le0,0.1081081081081081,results/b4_stratified.csv,"share_le0 (arm B, best_structure_source=random, mace)"
+B best_structure_source=random mace wilson_lo,0.0428518994041147,results/b4_stratified.csv,"wilson_lo (arm B, best_structure_source=random, mace)"
+B best_structure_source=random mace wilson_hi,0.2470853154412602,results/b4_stratified.csv,"wilson_hi (arm B, best_structure_source=random, mace)"
+B known_in_T_full=known chgnet n,2.0,results/b4_stratified.csv,"n (arm B, known_in_T_full=known, chgnet)"
+B known_in_T_full=known chgnet median,-0.05203,results/b4_stratified.csv,"median (arm B, known_in_T_full=known, chgnet)"
+B known_in_T_full=known chgnet k_le0,1.0,results/b4_stratified.csv,"k_le0 (arm B, known_in_T_full=known, chgnet)"
+B known_in_T_full=known chgnet share_le0,0.5,results/b4_stratified.csv,"share_le0 (arm B, known_in_T_full=known, chgnet)"
+B known_in_T_full=known chgnet wilson_lo,0.0945312057342307,results/b4_stratified.csv,"wilson_lo (arm B, known_in_T_full=known, chgnet)"
+B known_in_T_full=known chgnet wilson_hi,0.9054687942657692,results/b4_stratified.csv,"wilson_hi (arm B, known_in_T_full=known, chgnet)"
+B known_in_T_full=known mace n,2.0,results/b4_stratified.csv,"n (arm B, known_in_T_full=known, mace)"
+B known_in_T_full=known mace median,-0.0142599999999999,results/b4_stratified.csv,"median (arm B, known_in_T_full=known, mace)"
+B known_in_T_full=known mace k_le0,1.0,results/b4_stratified.csv,"k_le0 (arm B, known_in_T_full=known, mace)"
+B known_in_T_full=known mace share_le0,0.5,results/b4_stratified.csv,"share_le0 (arm B, known_in_T_full=known, mace)"
+B known_in_T_full=known mace wilson_lo,0.0945312057342307,results/b4_stratified.csv,"wilson_lo (arm B, known_in_T_full=known, mace)"
+B known_in_T_full=known mace wilson_hi,0.9054687942657692,results/b4_stratified.csv,"wilson_hi (arm B, known_in_T_full=known, mace)"
+B known_in_T_full=novel chgnet n,48.0,results/b4_stratified.csv,"n (arm B, known_in_T_full=novel, chgnet)"
+B known_in_T_full=novel chgnet median,0.0676799999999999,results/b4_stratified.csv,"median (arm B, known_in_T_full=novel, chgnet)"
+B known_in_T_full=novel chgnet k_le0,11.0,results/b4_stratified.csv,"k_le0 (arm B, known_in_T_full=novel, chgnet)"
+B known_in_T_full=novel chgnet share_le0,0.2291666666666666,results/b4_stratified.csv,"share_le0 (arm B, known_in_T_full=novel, chgnet)"
+B known_in_T_full=novel chgnet wilson_lo,0.1330782626691123,results/b4_stratified.csv,"wilson_lo (arm B, known_in_T_full=novel, chgnet)"
+B known_in_T_full=novel chgnet wilson_hi,0.3653926409000346,results/b4_stratified.csv,"wilson_hi (arm B, known_in_T_full=novel, chgnet)"
+B known_in_T_full=novel mace n,48.0,results/b4_stratified.csv,"n (arm B, known_in_T_full=novel, mace)"
+B known_in_T_full=novel mace median,0.07948,results/b4_stratified.csv,"median (arm B, known_in_T_full=novel, mace)"
+B known_in_T_full=novel mace k_le0,8.0,results/b4_stratified.csv,"k_le0 (arm B, known_in_T_full=novel, mace)"
+B known_in_T_full=novel mace share_le0,0.1666666666666666,results/b4_stratified.csv,"share_le0 (arm B, known_in_T_full=novel, mace)"
+B known_in_T_full=novel mace wilson_lo,0.0869551357648556,results/b4_stratified.csv,"wilson_lo (arm B, known_in_T_full=novel, mace)"
+B known_in_T_full=novel mace wilson_hi,0.295778284012556,results/b4_stratified.csv,"wilson_hi (arm B, known_in_T_full=novel, mace)"
+C all=all chgnet n,50.0,results/b4_stratified.csv,"n (arm C, all=all, chgnet)"
+C all=all chgnet median,0.012495,results/b4_stratified.csv,"median (arm C, all=all, chgnet)"
+C all=all chgnet k_le0,23.0,results/b4_stratified.csv,"k_le0 (arm C, all=all, chgnet)"
+C all=all chgnet share_le0,0.46,results/b4_stratified.csv,"share_le0 (arm C, all=all, chgnet)"
+C all=all chgnet wilson_lo,0.3296965219222435,results/b4_stratified.csv,"wilson_lo (arm C, all=all, chgnet)"
+C all=all chgnet wilson_hi,0.5960112860084253,results/b4_stratified.csv,"wilson_hi (arm C, all=all, chgnet)"
+C all=all mace n,50.0,results/b4_stratified.csv,"n (arm C, all=all, mace)"
+C all=all mace median,0.025965,results/b4_stratified.csv,"median (arm C, all=all, mace)"
+C all=all mace k_le0,18.0,results/b4_stratified.csv,"k_le0 (arm C, all=all, mace)"
+C all=all mace share_le0,0.36,results/b4_stratified.csv,"share_le0 (arm C, all=all, mace)"
+C all=all mace wilson_lo,0.2413874965184674,results/b4_stratified.csv,"wilson_lo (arm C, all=all, mace)"
+C all=all mace wilson_hi,0.498589831238873,results/b4_stratified.csv,"wilson_hi (arm C, all=all, mace)"
+C best_structure_source=prototype chgnet n,13.0,results/b4_stratified.csv,"n (arm C, best_structure_source=prototype, chgnet)"
+C best_structure_source=prototype chgnet median,-0.08355,results/b4_stratified.csv,"median (arm C, best_structure_source=prototype, chgnet)"
+C best_structure_source=prototype chgnet k_le0,9.0,results/b4_stratified.csv,"k_le0 (arm C, best_structure_source=prototype, chgnet)"
+C best_structure_source=prototype chgnet share_le0,0.6923076923076923,results/b4_stratified.csv,"share_le0 (arm C, best_structure_source=prototype, chgnet)"
+C best_structure_source=prototype chgnet wilson_lo,0.4236934318054903,results/b4_stratified.csv,"wilson_lo (arm C, best_structure_source=prototype, chgnet)"
+C best_structure_source=prototype chgnet wilson_hi,0.8731929634428948,results/b4_stratified.csv,"wilson_hi (arm C, best_structure_source=prototype, chgnet)"
+C best_structure_source=prototype mace n,13.0,results/b4_stratified.csv,"n (arm C, best_structure_source=prototype, mace)"
+C best_structure_source=prototype mace median,-0.07603,results/b4_stratified.csv,"median (arm C, best_structure_source=prototype, mace)"
+C best_structure_source=prototype mace k_le0,7.0,results/b4_stratified.csv,"k_le0 (arm C, best_structure_source=prototype, mace)"
+C best_structure_source=prototype mace share_le0,0.5384615384615384,results/b4_stratified.csv,"share_le0 (arm C, best_structure_source=prototype, mace)"
+C best_structure_source=prototype mace wilson_lo,0.29143795714506,results/b4_stratified.csv,"wilson_lo (arm C, best_structure_source=prototype, mace)"
+C best_structure_source=prototype mace wilson_hi,0.7679393219046169,results/b4_stratified.csv,"wilson_hi (arm C, best_structure_source=prototype, mace)"
+C best_structure_source=random chgnet n,37.0,results/b4_stratified.csv,"n (arm C, best_structure_source=random, chgnet)"
+C best_structure_source=random chgnet median,0.02192,results/b4_stratified.csv,"median (arm C, best_structure_source=random, chgnet)"
+C best_structure_source=random chgnet k_le0,14.0,results/b4_stratified.csv,"k_le0 (arm C, best_structure_source=random, chgnet)"
+C best_structure_source=random chgnet share_le0,0.3783783783783784,results/b4_stratified.csv,"share_le0 (arm C, best_structure_source=random, chgnet)"
+C best_structure_source=random chgnet wilson_lo,0.2406399917579826,results/b4_stratified.csv,"wilson_lo (arm C, best_structure_source=random, chgnet)"
+C best_structure_source=random chgnet wilson_hi,0.5389956956078235,results/b4_stratified.csv,"wilson_hi (arm C, best_structure_source=random, chgnet)"
+C best_structure_source=random mace n,37.0,results/b4_stratified.csv,"n (arm C, best_structure_source=random, mace)"
+C best_structure_source=random mace median,0.04575,results/b4_stratified.csv,"median (arm C, best_structure_source=random, mace)"
+C best_structure_source=random mace k_le0,11.0,results/b4_stratified.csv,"k_le0 (arm C, best_structure_source=random, mace)"
+C best_structure_source=random mace share_le0,0.2972972972972973,results/b4_stratified.csv,"share_le0 (arm C, best_structure_source=random, mace)"
+C best_structure_source=random mace wilson_lo,0.1748947864983201,results/b4_stratified.csv,"wilson_lo (arm C, best_structure_source=random, mace)"
+C best_structure_source=random mace wilson_hi,0.4578313591113566,results/b4_stratified.csv,"wilson_hi (arm C, best_structure_source=random, mace)"
+C known_in_T_full=known chgnet n,23.0,results/b4_stratified.csv,"n (arm C, known_in_T_full=known, chgnet)"
+C known_in_T_full=known chgnet median,0.01707,results/b4_stratified.csv,"median (arm C, known_in_T_full=known, chgnet)"
+C known_in_T_full=known chgnet k_le0,11.0,results/b4_stratified.csv,"k_le0 (arm C, known_in_T_full=known, chgnet)"
+C known_in_T_full=known chgnet share_le0,0.4782608695652174,results/b4_stratified.csv,"share_le0 (arm C, known_in_T_full=known, chgnet)"
+C known_in_T_full=known chgnet wilson_lo,0.2923715741664665,results/b4_stratified.csv,"wilson_lo (arm C, known_in_T_full=known, chgnet)"
+C known_in_T_full=known chgnet wilson_hi,0.6703726266357259,results/b4_stratified.csv,"wilson_hi (arm C, known_in_T_full=known, chgnet)"
+C known_in_T_full=known mace n,23.0,results/b4_stratified.csv,"n (arm C, known_in_T_full=known, mace)"
+C known_in_T_full=known mace median,0.01529,results/b4_stratified.csv,"median (arm C, known_in_T_full=known, mace)"
+C known_in_T_full=known mace k_le0,10.0,results/b4_stratified.csv,"k_le0 (arm C, known_in_T_full=known, mace)"
+C known_in_T_full=known mace share_le0,0.4347826086956521,results/b4_stratified.csv,"share_le0 (arm C, known_in_T_full=known, mace)"
+C known_in_T_full=known mace wilson_lo,0.2563463532567421,results/b4_stratified.csv,"wilson_lo (arm C, known_in_T_full=known, mace)"
+C known_in_T_full=known mace wilson_hi,0.6318862491498354,results/b4_stratified.csv,"wilson_hi (arm C, known_in_T_full=known, mace)"
+C known_in_T_full=novel chgnet n,27.0,results/b4_stratified.csv,"n (arm C, known_in_T_full=novel, chgnet)"
+C known_in_T_full=novel chgnet median,0.00869,results/b4_stratified.csv,"median (arm C, known_in_T_full=novel, chgnet)"
+C known_in_T_full=novel chgnet k_le0,12.0,results/b4_stratified.csv,"k_le0 (arm C, known_in_T_full=novel, chgnet)"
+C known_in_T_full=novel chgnet share_le0,0.4444444444444444,results/b4_stratified.csv,"share_le0 (arm C, known_in_T_full=novel, chgnet)"
+C known_in_T_full=novel chgnet wilson_lo,0.27585858177023,results/b4_stratified.csv,"wilson_lo (arm C, known_in_T_full=novel, chgnet)"
+C known_in_T_full=novel chgnet wilson_hi,0.6268697548677552,results/b4_stratified.csv,"wilson_hi (arm C, known_in_T_full=novel, chgnet)"
+C known_in_T_full=novel mace n,27.0,results/b4_stratified.csv,"n (arm C, known_in_T_full=novel, mace)"
+C known_in_T_full=novel mace median,0.04098,results/b4_stratified.csv,"median (arm C, known_in_T_full=novel, mace)"
+C known_in_T_full=novel mace k_le0,8.0,results/b4_stratified.csv,"k_le0 (arm C, known_in_T_full=novel, mace)"
+C known_in_T_full=novel mace share_le0,0.2962962962962963,results/b4_stratified.csv,"share_le0 (arm C, known_in_T_full=novel, mace)"
+C known_in_T_full=novel mace wilson_lo,0.1585304046977976,results/b4_stratified.csv,"wilson_lo (arm C, known_in_T_full=novel, mace)"
+C known_in_T_full=novel mace wilson_hi,0.4848068296414814,results/b4_stratified.csv,"wilson_hi (arm C, known_in_T_full=novel, mace)"
+C n_cations=1 chgnet n,1.0,results/b4_stratified.csv,"n (arm C, n_cations=1, chgnet)"
+C n_cations=1 chgnet median,0.14832,results/b4_stratified.csv,"median (arm C, n_cations=1, chgnet)"
+C n_cations=1 chgnet k_le0,0.0,results/b4_stratified.csv,"k_le0 (arm C, n_cations=1, chgnet)"
+C n_cations=1 chgnet share_le0,0.0,results/b4_stratified.csv,"share_le0 (arm C, n_cations=1, chgnet)"
+C n_cations=1 chgnet wilson_lo,0.0,results/b4_stratified.csv,"wilson_lo (arm C, n_cations=1, chgnet)"
+C n_cations=1 chgnet wilson_hi,0.7934506856227626,results/b4_stratified.csv,"wilson_hi (arm C, n_cations=1, chgnet)"
+C n_cations=1 mace n,1.0,results/b4_stratified.csv,"n (arm C, n_cations=1, mace)"
+C n_cations=1 mace median,0.0167,results/b4_stratified.csv,"median (arm C, n_cations=1, mace)"
+C n_cations=1 mace k_le0,0.0,results/b4_stratified.csv,"k_le0 (arm C, n_cations=1, mace)"
+C n_cations=1 mace share_le0,0.0,results/b4_stratified.csv,"share_le0 (arm C, n_cations=1, mace)"
+C n_cations=1 mace wilson_lo,0.0,results/b4_stratified.csv,"wilson_lo (arm C, n_cations=1, mace)"
+C n_cations=1 mace wilson_hi,0.7934506856227626,results/b4_stratified.csv,"wilson_hi (arm C, n_cations=1, mace)"
+C n_cations=2 chgnet n,14.0,results/b4_stratified.csv,"n (arm C, n_cations=2, chgnet)"
+C n_cations=2 chgnet median,0.02948,results/b4_stratified.csv,"median (arm C, n_cations=2, chgnet)"
+C n_cations=2 chgnet k_le0,5.0,results/b4_stratified.csv,"k_le0 (arm C, n_cations=2, chgnet)"
+C n_cations=2 chgnet share_le0,0.3571428571428571,results/b4_stratified.csv,"share_le0 (arm C, n_cations=2, chgnet)"
+C n_cations=2 chgnet wilson_lo,0.1634473175355414,results/b4_stratified.csv,"wilson_lo (arm C, n_cations=2, chgnet)"
+C n_cations=2 chgnet wilson_hi,0.612355768960926,results/b4_stratified.csv,"wilson_hi (arm C, n_cations=2, chgnet)"
+C n_cations=2 mace n,14.0,results/b4_stratified.csv,"n (arm C, n_cations=2, mace)"
+C n_cations=2 mace median,0.0436649999999999,results/b4_stratified.csv,"median (arm C, n_cations=2, mace)"
+C n_cations=2 mace k_le0,4.0,results/b4_stratified.csv,"k_le0 (arm C, n_cations=2, mace)"
+C n_cations=2 mace share_le0,0.2857142857142857,results/b4_stratified.csv,"share_le0 (arm C, n_cations=2, mace)"
+C n_cations=2 mace wilson_lo,0.1172137864457691,results/b4_stratified.csv,"wilson_lo (arm C, n_cations=2, mace)"
+C n_cations=2 mace wilson_hi,0.5464908432989318,results/b4_stratified.csv,"wilson_hi (arm C, n_cations=2, mace)"
+C n_cations=3 chgnet n,35.0,results/b4_stratified.csv,"n (arm C, n_cations=3, chgnet)"
+C n_cations=3 chgnet median,-0.00065,results/b4_stratified.csv,"median (arm C, n_cations=3, chgnet)"
+C n_cations=3 chgnet k_le0,18.0,results/b4_stratified.csv,"k_le0 (arm C, n_cations=3, chgnet)"
+C n_cations=3 chgnet share_le0,0.5142857142857142,results/b4_stratified.csv,"share_le0 (arm C, n_cations=3, chgnet)"
+C n_cations=3 chgnet wilson_lo,0.3556880459586856,results/b4_stratified.csv,"wilson_lo (arm C, n_cations=3, chgnet)"
+C n_cations=3 chgnet wilson_hi,0.6700576399749026,results/b4_stratified.csv,"wilson_hi (arm C, n_cations=3, chgnet)"
+C n_cations=3 mace n,35.0,results/b4_stratified.csv,"n (arm C, n_cations=3, mace)"
+C n_cations=3 mace median,0.02485,results/b4_stratified.csv,"median (arm C, n_cations=3, mace)"
+C n_cations=3 mace k_le0,14.0,results/b4_stratified.csv,"k_le0 (arm C, n_cations=3, mace)"
+C n_cations=3 mace share_le0,0.4,results/b4_stratified.csv,"share_le0 (arm C, n_cations=3, mace)"
+C n_cations=3 mace wilson_lo,0.2555072885938059,results/b4_stratified.csv,"wilson_lo (arm C, n_cations=3, mace)"
+C n_cations=3 mace wilson_hi,0.5642729098710749,results/b4_stratified.csv,"wilson_hi (arm C, n_cations=3, mace)"
+D all=all chgnet n,50.0,results/b4_stratified.csv,"n (arm D, all=all, chgnet)"
+D all=all chgnet median,0.085835,results/b4_stratified.csv,"median (arm D, all=all, chgnet)"
+D all=all chgnet k_le0,15.0,results/b4_stratified.csv,"k_le0 (arm D, all=all, chgnet)"
+D all=all chgnet share_le0,0.3,results/b4_stratified.csv,"share_le0 (arm D, all=all, chgnet)"
+D all=all chgnet wilson_lo,0.1910355350088095,results/b4_stratified.csv,"wilson_lo (arm D, all=all, chgnet)"
+D all=all chgnet wilson_hi,0.437503504644534,results/b4_stratified.csv,"wilson_hi (arm D, all=all, chgnet)"
+D all=all mace n,50.0,results/b4_stratified.csv,"n (arm D, all=all, mace)"
+D all=all mace median,0.108265,results/b4_stratified.csv,"median (arm D, all=all, mace)"
+D all=all mace k_le0,15.0,results/b4_stratified.csv,"k_le0 (arm D, all=all, mace)"
+D all=all mace share_le0,0.3,results/b4_stratified.csv,"share_le0 (arm D, all=all, mace)"
+D all=all mace wilson_lo,0.1910355350088095,results/b4_stratified.csv,"wilson_lo (arm D, all=all, mace)"
+D all=all mace wilson_hi,0.437503504644534,results/b4_stratified.csv,"wilson_hi (arm D, all=all, mace)"
+D best_structure_source=prototype chgnet n,9.0,results/b4_stratified.csv,"n (arm D, best_structure_source=prototype, chgnet)"
+D best_structure_source=prototype chgnet median,-0.04401,results/b4_stratified.csv,"median (arm D, best_structure_source=prototype, chgnet)"
+D best_structure_source=prototype chgnet k_le0,8.0,results/b4_stratified.csv,"k_le0 (arm D, best_structure_source=prototype, chgnet)"
+D best_structure_source=prototype chgnet share_le0,0.8888888888888888,results/b4_stratified.csv,"share_le0 (arm D, best_structure_source=prototype, chgnet)"
+D best_structure_source=prototype chgnet wilson_lo,0.5650002944233439,results/b4_stratified.csv,"wilson_lo (arm D, best_structure_source=prototype, chgnet)"
+D best_structure_source=prototype chgnet wilson_hi,0.9801091123614551,results/b4_stratified.csv,"wilson_hi (arm D, best_structure_source=prototype, chgnet)"
+D best_structure_source=prototype mace n,9.0,results/b4_stratified.csv,"n (arm D, best_structure_source=prototype, mace)"
+D best_structure_source=prototype mace median,-0.03193,results/b4_stratified.csv,"median (arm D, best_structure_source=prototype, mace)"
+D best_structure_source=prototype mace k_le0,8.0,results/b4_stratified.csv,"k_le0 (arm D, best_structure_source=prototype, mace)"
+D best_structure_source=prototype mace share_le0,0.8888888888888888,results/b4_stratified.csv,"share_le0 (arm D, best_structure_source=prototype, mace)"
+D best_structure_source=prototype mace wilson_lo,0.5650002944233439,results/b4_stratified.csv,"wilson_lo (arm D, best_structure_source=prototype, mace)"
+D best_structure_source=prototype mace wilson_hi,0.9801091123614551,results/b4_stratified.csv,"wilson_hi (arm D, best_structure_source=prototype, mace)"
+D best_structure_source=random chgnet n,41.0,results/b4_stratified.csv,"n (arm D, best_structure_source=random, chgnet)"
+D best_structure_source=random chgnet median,0.1183,results/b4_stratified.csv,"median (arm D, best_structure_source=random, chgnet)"
+D best_structure_source=random chgnet k_le0,7.0,results/b4_stratified.csv,"k_le0 (arm D, best_structure_source=random, chgnet)"
+D best_structure_source=random chgnet share_le0,0.1707317073170731,results/b4_stratified.csv,"share_le0 (arm D, best_structure_source=random, chgnet)"
+D best_structure_source=random chgnet wilson_lo,0.0852525197759499,results/b4_stratified.csv,"wilson_lo (arm D, best_structure_source=random, chgnet)"
+D best_structure_source=random chgnet wilson_hi,0.3126261240040417,results/b4_stratified.csv,"wilson_hi (arm D, best_structure_source=random, chgnet)"
+D best_structure_source=random mace n,41.0,results/b4_stratified.csv,"n (arm D, best_structure_source=random, mace)"
+D best_structure_source=random mace median,0.12312,results/b4_stratified.csv,"median (arm D, best_structure_source=random, mace)"
+D best_structure_source=random mace k_le0,7.0,results/b4_stratified.csv,"k_le0 (arm D, best_structure_source=random, mace)"
+D best_structure_source=random mace share_le0,0.1707317073170731,results/b4_stratified.csv,"share_le0 (arm D, best_structure_source=random, mace)"
+D best_structure_source=random mace wilson_lo,0.0852525197759499,results/b4_stratified.csv,"wilson_lo (arm D, best_structure_source=random, mace)"
+D best_structure_source=random mace wilson_hi,0.3126261240040417,results/b4_stratified.csv,"wilson_hi (arm D, best_structure_source=random, mace)"
+D known_in_T_full=known chgnet n,2.0,results/b4_stratified.csv,"n (arm D, known_in_T_full=known, chgnet)"
+D known_in_T_full=known chgnet median,-0.021125,results/b4_stratified.csv,"median (arm D, known_in_T_full=known, chgnet)"
+D known_in_T_full=known chgnet k_le0,1.0,results/b4_stratified.csv,"k_le0 (arm D, known_in_T_full=known, chgnet)"
+D known_in_T_full=known chgnet share_le0,0.5,results/b4_stratified.csv,"share_le0 (arm D, known_in_T_full=known, chgnet)"
+D known_in_T_full=known chgnet wilson_lo,0.0945312057342307,results/b4_stratified.csv,"wilson_lo (arm D, known_in_T_full=known, chgnet)"
+D known_in_T_full=known chgnet wilson_hi,0.9054687942657692,results/b4_stratified.csv,"wilson_hi (arm D, known_in_T_full=known, chgnet)"
+D known_in_T_full=known mace n,2.0,results/b4_stratified.csv,"n (arm D, known_in_T_full=known, mace)"
+D known_in_T_full=known mace median,0.007355,results/b4_stratified.csv,"median (arm D, known_in_T_full=known, mace)"
+D known_in_T_full=known mace k_le0,1.0,results/b4_stratified.csv,"k_le0 (arm D, known_in_T_full=known, mace)"
+D known_in_T_full=known mace share_le0,0.5,results/b4_stratified.csv,"share_le0 (arm D, known_in_T_full=known, mace)"
+D known_in_T_full=known mace wilson_lo,0.0945312057342307,results/b4_stratified.csv,"wilson_lo (arm D, known_in_T_full=known, mace)"
+D known_in_T_full=known mace wilson_hi,0.9054687942657692,results/b4_stratified.csv,"wilson_hi (arm D, known_in_T_full=known, mace)"
+D known_in_T_full=novel chgnet n,48.0,results/b4_stratified.csv,"n (arm D, known_in_T_full=novel, chgnet)"
+D known_in_T_full=novel chgnet median,0.085835,results/b4_stratified.csv,"median (arm D, known_in_T_full=novel, chgnet)"
+D known_in_T_full=novel chgnet k_le0,14.0,results/b4_stratified.csv,"k_le0 (arm D, known_in_T_full=novel, chgnet)"
+D known_in_T_full=novel chgnet share_le0,0.2916666666666667,results/b4_stratified.csv,"share_le0 (arm D, known_in_T_full=novel, chgnet)"
+D known_in_T_full=novel chgnet wilson_lo,0.1824157892651653,results/b4_stratified.csv,"wilson_lo (arm D, known_in_T_full=novel, chgnet)"
+D known_in_T_full=novel chgnet wilson_hi,0.431792598095717,results/b4_stratified.csv,"wilson_hi (arm D, known_in_T_full=novel, chgnet)"
+D known_in_T_full=novel mace n,48.0,results/b4_stratified.csv,"n (arm D, known_in_T_full=novel, mace)"
+D known_in_T_full=novel mace median,0.108265,results/b4_stratified.csv,"median (arm D, known_in_T_full=novel, mace)"
+D known_in_T_full=novel mace k_le0,14.0,results/b4_stratified.csv,"k_le0 (arm D, known_in_T_full=novel, mace)"
+D known_in_T_full=novel mace share_le0,0.2916666666666667,results/b4_stratified.csv,"share_le0 (arm D, known_in_T_full=novel, mace)"
+D known_in_T_full=novel mace wilson_lo,0.1824157892651653,results/b4_stratified.csv,"wilson_lo (arm D, known_in_T_full=novel, mace)"
+D known_in_T_full=novel mace wilson_hi,0.431792598095717,results/b4_stratified.csv,"wilson_hi (arm D, known_in_T_full=novel, mace)"
+CVAE_dep all=all chgnet n,53.0,results/b4_stratified.csv,"n (arm CVAE_dep, all=all, chgnet)"
+CVAE_dep all=all chgnet median,0.0861,results/b4_stratified.csv,"median (arm CVAE_dep, all=all, chgnet)"
+CVAE_dep all=all chgnet k_le0,5.0,results/b4_stratified.csv,"k_le0 (arm CVAE_dep, all=all, chgnet)"
+CVAE_dep all=all chgnet share_le0,0.0943396226415094,results/b4_stratified.csv,"share_le0 (arm CVAE_dep, all=all, chgnet)"
+CVAE_dep all=all chgnet wilson_lo,0.0409726414972504,results/b4_stratified.csv,"wilson_lo (arm CVAE_dep, all=all, chgnet)"
+CVAE_dep all=all chgnet wilson_hi,0.2025372737629627,results/b4_stratified.csv,"wilson_hi (arm CVAE_dep, all=all, chgnet)"
+CVAE_dep all=all mace n,53.0,results/b4_stratified.csv,"n (arm CVAE_dep, all=all, mace)"
+CVAE_dep all=all mace median,0.09958,results/b4_stratified.csv,"median (arm CVAE_dep, all=all, mace)"
+CVAE_dep all=all mace k_le0,4.0,results/b4_stratified.csv,"k_le0 (arm CVAE_dep, all=all, mace)"
+CVAE_dep all=all mace share_le0,0.0754716981132075,results/b4_stratified.csv,"share_le0 (arm CVAE_dep, all=all, mace)"
+CVAE_dep all=all mace wilson_lo,0.0297395550869467,results/b4_stratified.csv,"wilson_lo (arm CVAE_dep, all=all, mace)"
+CVAE_dep all=all mace wilson_hi,0.1785847748365322,results/b4_stratified.csv,"wilson_hi (arm CVAE_dep, all=all, mace)"
+CVAE_dep best_structure_source=prototype chgnet n,12.0,results/b4_stratified.csv,"n (arm CVAE_dep, best_structure_source=prototype, chgnet)"
+CVAE_dep best_structure_source=prototype chgnet median,0.033335,results/b4_stratified.csv,"median (arm CVAE_dep, best_structure_source=prototype, chgnet)"
+CVAE_dep best_structure_source=prototype chgnet k_le0,3.0,results/b4_stratified.csv,"k_le0 (arm CVAE_dep, best_structure_source=prototype, chgnet)"
+CVAE_dep best_structure_source=prototype chgnet share_le0,0.25,results/b4_stratified.csv,"share_le0 (arm CVAE_dep, best_structure_source=prototype, chgnet)"
+CVAE_dep best_structure_source=prototype chgnet wilson_lo,0.0889416683940547,results/b4_stratified.csv,"wilson_lo (arm CVAE_dep, best_structure_source=prototype, chgnet)"
+CVAE_dep best_structure_source=prototype chgnet wilson_hi,0.5323053349335657,results/b4_stratified.csv,"wilson_hi (arm CVAE_dep, best_structure_source=prototype, chgnet)"
+CVAE_dep best_structure_source=prototype mace n,12.0,results/b4_stratified.csv,"n (arm CVAE_dep, best_structure_source=prototype, mace)"
+CVAE_dep best_structure_source=prototype mace median,0.056435,results/b4_stratified.csv,"median (arm CVAE_dep, best_structure_source=prototype, mace)"
+CVAE_dep best_structure_source=prototype mace k_le0,3.0,results/b4_stratified.csv,"k_le0 (arm CVAE_dep, best_structure_source=prototype, mace)"
+CVAE_dep best_structure_source=prototype mace share_le0,0.25,results/b4_stratified.csv,"share_le0 (arm CVAE_dep, best_structure_source=prototype, mace)"
+CVAE_dep best_structure_source=prototype mace wilson_lo,0.0889416683940547,results/b4_stratified.csv,"wilson_lo (arm CVAE_dep, best_structure_source=prototype, mace)"
+CVAE_dep best_structure_source=prototype mace wilson_hi,0.5323053349335657,results/b4_stratified.csv,"wilson_hi (arm CVAE_dep, best_structure_source=prototype, mace)"
+CVAE_dep best_structure_source=random chgnet n,41.0,results/b4_stratified.csv,"n (arm CVAE_dep, best_structure_source=random, chgnet)"
+CVAE_dep best_structure_source=random chgnet median,0.0956,results/b4_stratified.csv,"median (arm CVAE_dep, best_structure_source=random, chgnet)"
+CVAE_dep best_structure_source=random chgnet k_le0,2.0,results/b4_stratified.csv,"k_le0 (arm CVAE_dep, best_structure_source=random, chgnet)"
+CVAE_dep best_structure_source=random chgnet share_le0,0.048780487804878,results/b4_stratified.csv,"share_le0 (arm CVAE_dep, best_structure_source=random, chgnet)"
+CVAE_dep best_structure_source=random chgnet wilson_lo,0.013480945365169,results/b4_stratified.csv,"wilson_lo (arm CVAE_dep, best_structure_source=random, chgnet)"
+CVAE_dep best_structure_source=random chgnet wilson_hi,0.1613897887037084,results/b4_stratified.csv,"wilson_hi (arm CVAE_dep, best_structure_source=random, chgnet)"
+CVAE_dep best_structure_source=random mace n,41.0,results/b4_stratified.csv,"n (arm CVAE_dep, best_structure_source=random, mace)"
+CVAE_dep best_structure_source=random mace median,0.11705,results/b4_stratified.csv,"median (arm CVAE_dep, best_structure_source=random, mace)"
+CVAE_dep best_structure_source=random mace k_le0,1.0,results/b4_stratified.csv,"k_le0 (arm CVAE_dep, best_structure_source=random, mace)"
+CVAE_dep best_structure_source=random mace share_le0,0.024390243902439,results/b4_stratified.csv,"share_le0 (arm CVAE_dep, best_structure_source=random, mace)"
+CVAE_dep best_structure_source=random mace wilson_lo,0.0043185315689124,results/b4_stratified.csv,"wilson_lo (arm CVAE_dep, best_structure_source=random, mace)"
+CVAE_dep best_structure_source=random mace wilson_hi,0.1259506205577423,results/b4_stratified.csv,"wilson_hi (arm CVAE_dep, best_structure_source=random, mace)"
+CVAE_dep known_in_T_full=known chgnet n,2.0,results/b4_stratified.csv,"n (arm CVAE_dep, known_in_T_full=known, chgnet)"
+CVAE_dep known_in_T_full=known chgnet median,0.10578,results/b4_stratified.csv,"median (arm CVAE_dep, known_in_T_full=known, chgnet)"
+CVAE_dep known_in_T_full=known chgnet k_le0,0.0,results/b4_stratified.csv,"k_le0 (arm CVAE_dep, known_in_T_full=known, chgnet)"
+CVAE_dep known_in_T_full=known chgnet share_le0,0.0,results/b4_stratified.csv,"share_le0 (arm CVAE_dep, known_in_T_full=known, chgnet)"
+CVAE_dep known_in_T_full=known chgnet wilson_lo,0.0,results/b4_stratified.csv,"wilson_lo (arm CVAE_dep, known_in_T_full=known, chgnet)"
+CVAE_dep known_in_T_full=known chgnet wilson_hi,0.6576197724933469,results/b4_stratified.csv,"wilson_hi (arm CVAE_dep, known_in_T_full=known, chgnet)"
+CVAE_dep known_in_T_full=known mace n,2.0,results/b4_stratified.csv,"n (arm CVAE_dep, known_in_T_full=known, mace)"
+CVAE_dep known_in_T_full=known mace median,0.159,results/b4_stratified.csv,"median (arm CVAE_dep, known_in_T_full=known, mace)"
+CVAE_dep known_in_T_full=known mace k_le0,0.0,results/b4_stratified.csv,"k_le0 (arm CVAE_dep, known_in_T_full=known, mace)"
+CVAE_dep known_in_T_full=known mace share_le0,0.0,results/b4_stratified.csv,"share_le0 (arm CVAE_dep, known_in_T_full=known, mace)"
+CVAE_dep known_in_T_full=known mace wilson_lo,0.0,results/b4_stratified.csv,"wilson_lo (arm CVAE_dep, known_in_T_full=known, mace)"
+CVAE_dep known_in_T_full=known mace wilson_hi,0.6576197724933469,results/b4_stratified.csv,"wilson_hi (arm CVAE_dep, known_in_T_full=known, mace)"
+CVAE_dep known_in_T_full=novel chgnet n,51.0,results/b4_stratified.csv,"n (arm CVAE_dep, known_in_T_full=novel, chgnet)"
+CVAE_dep known_in_T_full=novel chgnet median,0.0861,results/b4_stratified.csv,"median (arm CVAE_dep, known_in_T_full=novel, chgnet)"
+CVAE_dep known_in_T_full=novel chgnet k_le0,5.0,results/b4_stratified.csv,"k_le0 (arm CVAE_dep, known_in_T_full=novel, chgnet)"
+CVAE_dep known_in_T_full=novel chgnet share_le0,0.0980392156862745,results/b4_stratified.csv,"share_le0 (arm CVAE_dep, known_in_T_full=novel, chgnet)"
+CVAE_dep known_in_T_full=novel chgnet wilson_lo,0.0426080731076186,results/b4_stratified.csv,"wilson_lo (arm CVAE_dep, known_in_T_full=novel, chgnet)"
+CVAE_dep known_in_T_full=novel chgnet wilson_hi,0.2097823468108086,results/b4_stratified.csv,"wilson_hi (arm CVAE_dep, known_in_T_full=novel, chgnet)"
+CVAE_dep known_in_T_full=novel mace n,51.0,results/b4_stratified.csv,"n (arm CVAE_dep, known_in_T_full=novel, mace)"
+CVAE_dep known_in_T_full=novel mace median,0.09958,results/b4_stratified.csv,"median (arm CVAE_dep, known_in_T_full=novel, mace)"
+CVAE_dep known_in_T_full=novel mace k_le0,4.0,results/b4_stratified.csv,"k_le0 (arm CVAE_dep, known_in_T_full=novel, mace)"
+CVAE_dep known_in_T_full=novel mace share_le0,0.0784313725490196,results/b4_stratified.csv,"share_le0 (arm CVAE_dep, known_in_T_full=novel, mace)"
+CVAE_dep known_in_T_full=novel mace wilson_lo,0.0309221967884891,results/b4_stratified.csv,"wilson_lo (arm CVAE_dep, known_in_T_full=novel, mace)"
+CVAE_dep known_in_T_full=novel mace wilson_hi,0.1849994631259588,results/b4_stratified.csv,"wilson_hi (arm CVAE_dep, known_in_T_full=novel, mace)"
+A pool distinct valid,11744,results/b4_sample_composition.csv,value (quantity n_unique_valid_pool)
+A eligible,331,results/b4_sample_composition.csv,value (quantity n_eligible_14_cation)
+A eligible share %,2.8,results/b4_sample_composition.csv,value (quantity share_pool_eligible_14_cation)
+A n analysed,50,results/b4_sample_composition.csv,value (quantity n_candidates)
+A known,5,results/b4_sample_composition.csv,value (quantity k_known_T_full)
+A with prototype hypothesis,31,results/b4_search_uncertainty.csv,share_with_prototype x n
+A best converged CHGNet,40,results/b4_protocol_counts.csv,best_converged_k_chgnet
+A best converged MACE,49,results/b4_protocol_counts.csv,best_converged_k_mace
+A k_n_cations_1,0.0,results/b4_sample_composition.csv,value (quantity k_n_cations_1)
+A k_n_cations_2,0.0,results/b4_sample_composition.csv,value (quantity k_n_cations_2)
+A n_distinct_families,41.0,results/b4_sample_composition.csv,value (quantity n_distinct_families)
+B pool distinct valid,8870,results/b4_sample_composition.csv,value (quantity n_unique_valid_pool)
+B eligible,680,results/b4_sample_composition.csv,value (quantity n_eligible_14_cation)
+B eligible share %,7.7,results/b4_sample_composition.csv,value (quantity share_pool_eligible_14_cation)
+B n analysed,50,results/b4_sample_composition.csv,value (quantity n_candidates)
+B known,2,results/b4_sample_composition.csv,value (quantity k_known_T_full)
+B with prototype hypothesis,27,results/b4_search_uncertainty.csv,share_with_prototype x n
+B best converged CHGNet,32,results/b4_protocol_counts.csv,best_converged_k_chgnet
+B best converged MACE,49,results/b4_protocol_counts.csv,best_converged_k_mace
+B k_n_cations_1,0.0,results/b4_sample_composition.csv,value (quantity k_n_cations_1)
+B k_n_cations_2,0.0,results/b4_sample_composition.csv,value (quantity k_n_cations_2)
+B n_distinct_families,38.0,results/b4_sample_composition.csv,value (quantity n_distinct_families)
+C pool distinct valid,765,results/b4_sample_composition.csv,value (quantity n_unique_valid_pool)
+C eligible,154,results/b4_sample_composition.csv,value (quantity n_eligible_14_cation)
+C eligible share %,20.1,results/b4_sample_composition.csv,value (quantity share_pool_eligible_14_cation)
+C n analysed,50,results/b4_sample_composition.csv,value (quantity n_candidates)
+C known,23,results/b4_sample_composition.csv,value (quantity k_known_T_full)
+C with prototype hypothesis,43,results/b4_search_uncertainty.csv,share_with_prototype x n
+C best converged CHGNet,34,results/b4_protocol_counts.csv,best_converged_k_chgnet
+C best converged MACE,49,results/b4_protocol_counts.csv,best_converged_k_mace
+C k_n_cations_1,1.0,results/b4_sample_composition.csv,value (quantity k_n_cations_1)
+C k_n_cations_2,14.0,results/b4_sample_composition.csv,value (quantity k_n_cations_2)
+C n_distinct_families,26.0,results/b4_sample_composition.csv,value (quantity n_distinct_families)
+D pool distinct valid,2135,results/b4_sample_composition.csv,value (quantity n_unique_valid_pool)
+D eligible,839,results/b4_sample_composition.csv,value (quantity n_eligible_14_cation)
+D eligible share %,39.3,results/b4_sample_composition.csv,value (quantity share_pool_eligible_14_cation)
+D n analysed,50,results/b4_sample_composition.csv,value (quantity n_candidates)
+D known,2,results/b4_sample_composition.csv,value (quantity k_known_T_full)
+D with prototype hypothesis,20,results/b4_search_uncertainty.csv,share_with_prototype x n
+D best converged CHGNet,31,results/b4_protocol_counts.csv,best_converged_k_chgnet
+D best converged MACE,48,results/b4_protocol_counts.csv,best_converged_k_mace
+D k_n_cations_1,0.0,results/b4_sample_composition.csv,value (quantity k_n_cations_1)
+D k_n_cations_2,0.0,results/b4_sample_composition.csv,value (quantity k_n_cations_2)
+D n_distinct_families,39.0,results/b4_sample_composition.csv,value (quantity n_distinct_families)
+CVAE_dep pool distinct valid,66,results/b4_sample_composition.csv,value (quantity n_unique_valid_pool)
+CVAE_dep eligible,53,results/b4_sample_composition.csv,value (quantity n_eligible_14_cation)
+CVAE_dep eligible share %,80.3,results/b4_sample_composition.csv,value (quantity share_pool_eligible_14_cation)
+CVAE_dep n analysed,53,results/b4_sample_composition.csv,value (quantity n_candidates)
+CVAE_dep known,2,results/b4_sample_composition.csv,value (quantity k_known_T_full)
+CVAE_dep with prototype hypothesis,29,results/b4_search_uncertainty.csv,share_with_prototype x n
+CVAE_dep best converged CHGNet,33,results/b4_protocol_counts.csv,best_converged_k_chgnet
+CVAE_dep best converged MACE,53,results/b4_protocol_counts.csv,best_converged_k_mace
+CVAE_dep k_n_cations_1,0.0,results/b4_sample_composition.csv,value (quantity k_n_cations_1)
+CVAE_dep k_n_cations_2,0.0,results/b4_sample_composition.csv,value (quantity k_n_cations_2)
+CVAE_dep n_distinct_families,35.0,results/b4_sample_composition.csv,value (quantity n_distinct_families)
+TOTAL chgnet_relaxations_as_run,1837.0,results/b4_protocol_counts.csv,chgnet_relaxations_as_run
+TOTAL chgnet_relaxations_rebuilt_spinel,8.0,results/b4_protocol_counts.csv,chgnet_relaxations_rebuilt_spinel
+TOTAL mace_relaxations_as_run,267.0,results/b4_protocol_counts.csv,mace_relaxations_as_run
+TOTAL mace_relaxations_rebuilt_spinel,2.0,results/b4_protocol_counts.csv,mace_relaxations_rebuilt_spinel
+TOTAL reference_relaxations_chgnet,16.0,results/b4_protocol_counts.csv,reference_relaxations_chgnet
+TOTAL reference_relaxations_mace,16.0,results/b4_protocol_counts.csv,reference_relaxations_mace
+TOTAL mace_seedstart_discarded,50.0,results/b4_protocol_counts.csv,mace_seedstart_discarded
+TOTAL n_misbuilt_hypotheses,8.0,results/b4_protocol_counts.csv,n_misbuilt_hypotheses
+A chgnet_hyp_converged_share_all,0.7112299465240641,results/b4_protocol_counts.csv,chgnet_hyp_converged_share_all
+A chgnet_hyp_at_step_cap_share,0.2914438502673797,results/b4_protocol_counts.csv,chgnet_hyp_at_step_cap_share
+A n_candidates_relaxed,50.0,results/b4_protocol_counts.csv,n_candidates_relaxed
+B chgnet_hyp_converged_share_all,0.6801075268817204,results/b4_protocol_counts.csv,chgnet_hyp_converged_share_all
+B chgnet_hyp_at_step_cap_share,0.3198924731182795,results/b4_protocol_counts.csv,chgnet_hyp_at_step_cap_share
+B n_candidates_relaxed,50.0,results/b4_protocol_counts.csv,n_candidates_relaxed
+C chgnet_hyp_converged_share_all,0.649546827794562,results/b4_protocol_counts.csv,chgnet_hyp_converged_share_all
+C chgnet_hyp_at_step_cap_share,0.3504531722054381,results/b4_protocol_counts.csv,chgnet_hyp_at_step_cap_share
+C n_candidates_relaxed,50.0,results/b4_protocol_counts.csv,n_candidates_relaxed
+D chgnet_hyp_converged_share_all,0.5911949685534591,results/b4_protocol_counts.csv,chgnet_hyp_converged_share_all
+D chgnet_hyp_at_step_cap_share,0.4119496855345912,results/b4_protocol_counts.csv,chgnet_hyp_at_step_cap_share
+D n_candidates_relaxed,50.0,results/b4_protocol_counts.csv,n_candidates_relaxed
+CVAE_dep chgnet_hyp_converged_share_all,0.7421052631578947,results/b4_protocol_counts.csv,chgnet_hyp_converged_share_all
+CVAE_dep chgnet_hyp_at_step_cap_share,0.2631578947368421,results/b4_protocol_counts.csv,chgnet_hyp_at_step_cap_share
+CVAE_dep n_candidates_relaxed,66.0,results/b4_protocol_counts.csv,n_candidates_relaxed
+"CHGNet hypotheses converged, min over populations",0.59,results/b4_protocol_counts.csv,chgnet_hyp_converged_share_all
+"CHGNet hypotheses converged, max over populations",0.74,results/b4_protocol_counts.csv,chgnet_hyp_converged_share_all
+A n_hyp_min,4.0,results/b4_search_uncertainty.csv,n_hyp_min
+A n_hyp_median,6.0,results/b4_search_uncertainty.csv,n_hyp_median
+A n_hyp_max,16.0,results/b4_search_uncertainty.csv,n_hyp_max
+A spread_median,0.7813262939453125,results/b4_search_uncertainty.csv,spread_median
+A spread_max,3.754340431906961,results/b4_search_uncertainty.csv,spread_max
+A k_gap_lt_0p02_distinct,16.0,results/b4_search_uncertainty.csv,k_gap_lt_0p02_distinct
+A k_best_is_prototype,14.0,results/b4_search_uncertainty.csv,k_best_is_prototype
+A k_best_not_converged,10.0,results/b4_search_uncertainty.csv,k_best_not_converged
+A share_best_not_converged,0.2,results/b4_search_uncertainty.csv,share_best_not_converged
+A share_best_not_converged_lo,0.1124375001577611,results/b4_search_uncertainty.csv,share_best_not_converged_lo
+A share_best_not_converged_hi,0.3303710593222542,results/b4_search_uncertainty.csv,share_best_not_converged_hi
+B n_hyp_min,4.0,results/b4_search_uncertainty.csv,n_hyp_min
+B n_hyp_median,6.0,results/b4_search_uncertainty.csv,n_hyp_median
+B n_hyp_max,16.0,results/b4_search_uncertainty.csv,n_hyp_max
+B spread_median,0.7516134088689626,results/b4_search_uncertainty.csv,spread_median
+B spread_max,5.019057083129884,results/b4_search_uncertainty.csv,spread_max
+B k_gap_lt_0p02_distinct,13.0,results/b4_search_uncertainty.csv,k_gap_lt_0p02_distinct
+B k_best_is_prototype,13.0,results/b4_search_uncertainty.csv,k_best_is_prototype
+B k_best_not_converged,18.0,results/b4_search_uncertainty.csv,k_best_not_converged
+B share_best_not_converged,0.36,results/b4_search_uncertainty.csv,share_best_not_converged
+B share_best_not_converged_lo,0.2413874965184674,results/b4_search_uncertainty.csv,share_best_not_converged_lo
+B share_best_not_converged_hi,0.498589831238873,results/b4_search_uncertainty.csv,share_best_not_converged_hi
+C n_hyp_min,4.0,results/b4_search_uncertainty.csv,n_hyp_min
+C n_hyp_median,6.0,results/b4_search_uncertainty.csv,n_hyp_median
+C n_hyp_max,16.0,results/b4_search_uncertainty.csv,n_hyp_max
+C spread_median,1.169152641296387,results/b4_search_uncertainty.csv,spread_median
+C spread_max,3.2159961700439457,results/b4_search_uncertainty.csv,spread_max
+C k_gap_lt_0p02_distinct,11.0,results/b4_search_uncertainty.csv,k_gap_lt_0p02_distinct
+C k_best_is_prototype,13.0,results/b4_search_uncertainty.csv,k_best_is_prototype
+C k_best_not_converged,16.0,results/b4_search_uncertainty.csv,k_best_not_converged
+C share_best_not_converged,0.32,results/b4_search_uncertainty.csv,share_best_not_converged
+C share_best_not_converged_lo,0.2075821626065684,results/b4_search_uncertainty.csv,share_best_not_converged_lo
+C share_best_not_converged_hi,0.4581029730814407,results/b4_search_uncertainty.csv,share_best_not_converged_hi
+D n_hyp_min,4.0,results/b4_search_uncertainty.csv,n_hyp_min
+D n_hyp_median,4.0,results/b4_search_uncertainty.csv,n_hyp_median
+D n_hyp_max,16.0,results/b4_search_uncertainty.csv,n_hyp_max
+D spread_median,0.70508506081321,results/b4_search_uncertainty.csv,spread_median
+D spread_max,2.536632537841797,results/b4_search_uncertainty.csv,spread_max
+D k_gap_lt_0p02_distinct,15.0,results/b4_search_uncertainty.csv,k_gap_lt_0p02_distinct
+D k_best_is_prototype,9.0,results/b4_search_uncertainty.csv,k_best_is_prototype
+D k_best_not_converged,19.0,results/b4_search_uncertainty.csv,k_best_not_converged
+D share_best_not_converged,0.38,results/b4_search_uncertainty.csv,share_best_not_converged
+D share_best_not_converged_lo,0.2586278931019359,results/b4_search_uncertainty.csv,share_best_not_converged_lo
+D share_best_not_converged_hi,0.5184955306900703,results/b4_search_uncertainty.csv,share_best_not_converged_hi
+CVAE_dep n_hyp_min,4.0,results/b4_search_uncertainty.csv,n_hyp_min
+CVAE_dep n_hyp_median,6.0,results/b4_search_uncertainty.csv,n_hyp_median
+CVAE_dep n_hyp_max,16.0,results/b4_search_uncertainty.csv,n_hyp_max
+CVAE_dep spread_median,0.8502182006835941,results/b4_search_uncertainty.csv,spread_median
+CVAE_dep spread_max,4.042025883992515,results/b4_search_uncertainty.csv,spread_max
+CVAE_dep k_gap_lt_0p02_distinct,18.0,results/b4_search_uncertainty.csv,k_gap_lt_0p02_distinct
+CVAE_dep k_best_is_prototype,12.0,results/b4_search_uncertainty.csv,k_best_is_prototype
+CVAE_dep k_best_not_converged,20.0,results/b4_search_uncertainty.csv,k_best_not_converged
+CVAE_dep share_best_not_converged,0.3773584905660377,results/b4_search_uncertainty.csv,share_best_not_converged
+CVAE_dep share_best_not_converged_lo,0.2593626547287611,results/b4_search_uncertainty.csv,share_best_not_converged_lo
+CVAE_dep share_best_not_converged_hi,0.5119310405824662,results/b4_search_uncertainty.csv,share_best_not_converged_hi
+"spread median, min over populations",0.71,results/b4_search_uncertainty.csv,spread_median
+"spread median, max over populations",1.17,results/b4_search_uncertainty.csv,spread_median
+"spread max, max over populations",5.02,results/b4_search_uncertainty.csv,spread_max
+"best and second best within 0.02 (distinct), min",11,results/b4_search_uncertainty.csv,k_gap_lt_0p02_distinct
+"best and second best within 0.02 (distinct), max",18,results/b4_search_uncertainty.csv,k_gap_lt_0p02_distinct
+A cross n,50.0,results/b4_cross_potential.csv,n (stratum all)
+A cross mean_diff,0.0060387999999999,results/b4_cross_potential.csv,mean_diff (stratum all)
+A cross MAD,0.0293943999999999,results/b4_cross_potential.csv,MAD (stratum all)
+A cross max_abs,0.22155,results/b4_cross_potential.csv,max_abs (stratum all)
+A cross sign_agreement,0.92,results/b4_cross_potential.csv,sign_agreement (stratum all)
+A cross k_le0_both,10.0,results/b4_cross_potential.csv,k_le0_both (stratum all)
+A cross spearman,0.8821608643457383,results/b4_cross_potential.csv,spearman (stratum all)
+B cross n,50.0,results/b4_cross_potential.csv,n (stratum all)
+B cross mean_diff,0.0170994,results/b4_cross_potential.csv,mean_diff (stratum all)
+B cross MAD,0.0264498,results/b4_cross_potential.csv,MAD (stratum all)
+B cross max_abs,0.0741099999999999,results/b4_cross_potential.csv,max_abs (stratum all)
+B cross sign_agreement,0.9,results/b4_cross_potential.csv,sign_agreement (stratum all)
+B cross k_le0_both,8.0,results/b4_cross_potential.csv,k_le0_both (stratum all)
+B cross spearman,0.9418967587034812,results/b4_cross_potential.csv,spearman (stratum all)
+C cross n,50.0,results/b4_cross_potential.csv,n (stratum all)
+C cross mean_diff,0.0144208,results/b4_cross_potential.csv,mean_diff (stratum all)
+C cross MAD,0.0360192,results/b4_cross_potential.csv,MAD (stratum all)
+C cross max_abs,0.32377,results/b4_cross_potential.csv,max_abs (stratum all)
+C cross sign_agreement,0.86,results/b4_cross_potential.csv,sign_agreement (stratum all)
+C cross k_le0_both,17.0,results/b4_cross_potential.csv,k_le0_both (stratum all)
+C cross spearman,0.8879231692677071,results/b4_cross_potential.csv,spearman (stratum all)
+D cross n,50.0,results/b4_cross_potential.csv,n (stratum all)
+D cross mean_diff,0.006546,results/b4_cross_potential.csv,mean_diff (stratum all)
+D cross MAD,0.0348787999999999,results/b4_cross_potential.csv,MAD (stratum all)
+D cross max_abs,0.1390599999999999,results/b4_cross_potential.csv,max_abs (stratum all)
+D cross sign_agreement,0.92,results/b4_cross_potential.csv,sign_agreement (stratum all)
+D cross k_le0_both,13.0,results/b4_cross_potential.csv,k_le0_both (stratum all)
+D cross spearman,0.9195198079231692,results/b4_cross_potential.csv,spearman (stratum all)
+CVAE_dep cross n,53.0,results/b4_cross_potential.csv,n (stratum all)
+CVAE_dep cross mean_diff,0.017723396226415,results/b4_cross_potential.csv,mean_diff (stratum all)
+CVAE_dep cross MAD,0.0303505660377358,results/b4_cross_potential.csv,MAD (stratum all)
+CVAE_dep cross max_abs,0.21856,results/b4_cross_potential.csv,max_abs (stratum all)
+CVAE_dep cross sign_agreement,0.981132075471698,results/b4_cross_potential.csv,sign_agreement (stratum all)
+CVAE_dep cross k_le0_both,4.0,results/b4_cross_potential.csv,k_le0_both (stratum all)
+CVAE_dep cross spearman,0.9304950814384776,results/b4_cross_potential.csv,spearman (stratum all)
+cross MAD min,0.026,results/b4_cross_potential.csv,MAD (stratum all)
+cross MAD max,0.036,results/b4_cross_potential.csv,MAD (stratum all)
+cross sign agreement min,0.86,results/b4_cross_potential.csv,sign_agreement (stratum all)
+cross sign agreement max,0.981,results/b4_cross_potential.csv,sign_agreement (stratum all)
+cross Spearman min,0.882,results/b4_cross_potential.csv,spearman (stratum all)
+cross Spearman max,0.942,results/b4_cross_potential.csv,spearman (stratum all)
+cross mean diff min,0.006,results/b4_cross_potential.csv,mean_diff (stratum all)
+cross mean diff max,0.018,results/b4_cross_potential.csv,mean_diff (stratum all)
+cross MAD prototype min,0.012,results/b4_cross_potential.csv,MAD (stratum prototype)
+cross MAD prototype max,0.026,results/b4_cross_potential.csv,MAD (stratum prototype)
+cross MAD random min,0.03,results/b4_cross_potential.csv,MAD (stratum random)
+cross MAD random max,0.042,results/b4_cross_potential.csv,MAD (stratum random)
+formulas relaxed in two samples,18,results/b4_repeat_formulas.csv,rows
+pairs where a random structure won both times,12,results/b4_repeat_formulas.csv,best_tags
+their median CHGNet difference,0.055,results/b4_repeat_formulas.csv,dE_chgnet_range
+their max CHGNet difference,0.149,results/b4_repeat_formulas.csv,dE_chgnet_range
+formulas changing sign,4,results/b4_repeat_formulas.csv,dE_chgnet_values
+pairs where a prototype won both times,3,results/b4_repeat_formulas.csv,best_tags
+max CHGNet difference when a prototype won both times,0.0,results/b4_repeat_formulas.csv,dE_chgnet_range
+"power arcsine (Cohen h), normal approx. increase n=50",0.518 (diff 0.268),results/b4_power.csv,"detectable_rate, min_detectable_difference"
+"power arcsine (Cohen h), normal approx. decrease n=50",0.058 (diff 0.192),results/b4_power.csv,"detectable_rate, min_detectable_difference"
+"power Fisher exact, two-sided, enumerated increase n=50",0.540 (diff 0.290),results/b4_power.csv,"detectable_rate, min_detectable_difference"
+"power Fisher exact, two-sided, enumerated decrease n=50",0.040 (diff 0.210),results/b4_power.csv,"detectable_rate, min_detectable_difference"
+"power arcsine, n per arm for 0.25 vs 0.35 increase n=328",0.350 (diff 0.100),results/b4_power.csv,"detectable_rate, min_detectable_difference"
+candidates in figure,253,results/b4_figure_data.csv,rows
+C: known among five lowest CHGNet,5,results/b4_figure_data.csv,"known_T_full, dE_chgnet"
+A elem_share_Ga,0.24,results/b4_sample_composition.csv,value (quantity elem_share_Ga)
+B elem_share_Ga,0.12,results/b4_sample_composition.csv,value (quantity elem_share_Ga)
+C elem_share_Ga,0.22,results/b4_sample_composition.csv,value (quantity elem_share_Ga)
+D elem_share_Ga,0.06,results/b4_sample_composition.csv,value (quantity elem_share_Ga)
+CVAE_dep elem_share_Ga,0.18867924528301888,results/b4_sample_composition.csv,value (quantity elem_share_Ga)
+A Ti2O3 reference used,6.0,results/b4_sample_composition.csv,k_reduced_reference_Ti2O3
+A SnO reference used,9.0,results/b4_sample_composition.csv,k_reduced_reference_SnO
+B Ti2O3 reference used,9.0,results/b4_sample_composition.csv,k_reduced_reference_Ti2O3
+B SnO reference used,9.0,results/b4_sample_composition.csv,k_reduced_reference_SnO
+C Ti2O3 reference used,2.0,results/b4_sample_composition.csv,k_reduced_reference_Ti2O3
+C SnO reference used,3.0,results/b4_sample_composition.csv,k_reduced_reference_SnO
+D Ti2O3 reference used,5.0,results/b4_sample_composition.csv,k_reduced_reference_Ti2O3
+D SnO reference used,8.0,results/b4_sample_composition.csv,k_reduced_reference_SnO
+CVAE_dep Ti2O3 reference used,11.0,results/b4_sample_composition.csv,k_reduced_reference_Ti2O3
+CVAE_dep SnO reference used,10.0,results/b4_sample_composition.csv,k_reduced_reference_SnO

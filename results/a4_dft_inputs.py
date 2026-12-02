@@ -2,9 +2,9 @@
 """
 a4_dft_inputs.py
 ================
-Generate VASP and Quantum ESPRESSO inputs for the CVAE candidates of MTCOMM-D-26-04679,
-starting from uMLIP-relaxed structures. This is the "one command away" hand-off: the
-reviewers asked for DFT validation, and this produces ready-to-submit inputs.
+Generate VASP and Quantum ESPRESSO inputs for the CVAE candidates,
+starting from uMLIP-relaxed structures. This is the "one command away" hand-off for DFT
+validation: it produces ready-to-submit inputs.
 
 USAGE
 -----
@@ -39,7 +39,7 @@ converged explicitly before publication.
 WHAT YOU STILL HAVE TO DO
 -------------------------
 1. Converge cutoffs and k-meshes. The defaults here are sensible, not converged.
-2. For the formation energies the reviewers want, run the SAME settings on the
+2. For formation energies, run the SAME settings on the
    competing phases (binary oxides at minimum; ideally the full MP hull).
 3. These candidates include several that can only be charge-balanced with Ti(3+) or
    Sn(2+). Those are open-shell and need a spin-polarised calculation (ISPIN=2 /

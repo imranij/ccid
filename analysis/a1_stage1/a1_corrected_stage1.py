@@ -1,4 +1,4 @@
-"""Corrected Stage-1 screen for MTCOMM-D-26-04679 (agent a1).
+"""Corrected Stage-1 screen (agent a1).
 
 Produces, in results/ with prefix a1_ :
   * an exact re-scoring of the legacy pipeline (audit / before tables)
